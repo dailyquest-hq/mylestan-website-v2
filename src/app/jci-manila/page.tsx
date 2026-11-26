@@ -8,11 +8,12 @@ import imgAreaconTeam from "@/assets/jci/areacon-2019-champion-team.jpg";
 import imgAreaconStage from "@/assets/jci/areacon-2019-stage.jpg";
 import imgNatconAssembly from "@/assets/jci/natcon-2019-general-assembly.jpg";
 import imgNatconStage from "@/assets/jci/natcon-2019-stage.jpg";
+import imgJciGrandSlam from "@/assets/media-speaking/jci-grand-slam-november-2026.jpg";
 
 export const metadata: Metadata = {
   title: "Myles Yeo Tan | JCI Manila Achievements, Leadership, and Public Speaking Champion Philippines",
   description:
-    "Discover the JCI Manila achievements of Myles Yeo Tan — 2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-long record of leadership, training, ONTO projects, Sea of Life, and community-building within JCI Philippines.",
+    "Discover the JCI Manila achievements of Myles Yeo Tan — 2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, 2026 JCI Grand Slammer, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-long record of leadership, training, ONTO projects, Sea of Life, and community-building within JCI Philippines.",
   keywords: [
     "Myles Yeo Tan JCI Manila",
     "Myles Tan JCI Philippines",
@@ -34,6 +35,9 @@ export const metadata: Metadata = {
     "Grand Slam Mission Clark 2026",
     "Myles Tan Clark 2026 Project Chairman",
     "The Asian Pearl JCI Manila feature",
+    "Myles Tan JCI Grand Slammer",
+    "2026 JCI Manila Grand Slammers",
+    "JCI Grand Slam Award 2026",
     "JCI World Congress 2026 bid Philippines",
   ],
   alternates: {
@@ -42,7 +46,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Myles Yeo Tan | JCI Manila Achievements, Leadership, and Public Speaking Champion Philippines",
     description:
-      "2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-plus record of leadership, service, and community impact within JCI Manila and JCI Philippines.",
+      "2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, 2026 JCI Grand Slammer, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-plus record of leadership, service, and community impact within JCI Manila and JCI Philippines.",
     url: "https://mylesyeotan.com/jci-manila",
     type: "profile",
     images: [
@@ -58,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Myles Yeo Tan | JCI Manila Achievements, Leadership, and Public Speaking Champion Philippines",
     description:
-      "2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-plus record of leadership, service, and community impact within JCI Manila and JCI Philippines.",
+      "2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, 2026 JCI Grand Slammer, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-plus record of leadership, service, and community impact within JCI Manila and JCI Philippines.",
     images: ["/og-image.jpg"],
   },
 };
@@ -120,6 +124,7 @@ const trainingRoles = [
 ];
 
 const achievements = [
+  "2026 JCI Grand Slammer — won the JCI Grand Slam Award for attending all four JCI Area Conferences",
   "Long-time JCI Manila member since 2012",
   "Active leadership and service record within JCI Philippines",
   "Led multiple ONTO initiatives that strengthened sister-chapter ties",
@@ -228,6 +233,45 @@ export default function JCIPage() {
                 <div key={project.title}>{inner}</div>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* 2026 JCI Grand Slam */}
+      <section className="bg-[#f5f5f5] text-[#282828] py-20 md:py-32 px-5">
+        <div className="max-w-[1600px] mx-auto">
+          <div className="flex flex-col lg:flex-row gap-16 lg:gap-24 items-start">
+            <div className="w-full lg:w-[55%] flex flex-col gap-6">
+              <SectionLabel color="orange">JCI Grand Slam · 2026</SectionLabel>
+              <h2 className="font-darker font-semibold text-4xl md:text-[56px] leading-[0.9]">
+                Myles Tan, 2026 JCI Grand Slammer
+              </h2>
+              <div className="font-inter text-lg text-[#282828] leading-relaxed space-y-5">
+                <p>
+                  Myles Yeo Tan won the JCI Grand Slam Award in 2026 by attending all four JCI Area Conferences across every region of the world — in Spain, Antigua, Côte d&apos;Ivoire, and Japan.
+                </p>
+                <p>
+                  The four 2026 JCI Manila Grand Slammers reported by The Asian Pearl are Luis Angelo &ldquo;LA&rdquo; Sevilla, Atty. Jerik Jacoba, Keon Chester Chan, and Myles Yeo Tan.
+                </p>
+                <p>
+                  <strong>Grand Slammer status and project chairmanship are different things.</strong> The Grand Slam is earned by attending all four conferences. Project Chairman of the Grand Slam Mission for Clark 2026 is a separate leadership role Myles held in the campaign for JCI World Congress 2026.
+                </p>
+              </div>
+              <Link href="https://theasianpearl.com/%f0%9f%8c%8d%f0%9f%8f%86-from-manila-to-the-world-against-all-odds/" target="_blank" rel="noopener noreferrer" className="self-start font-poppins font-bold text-sm uppercase tracking-wider text-[#ed5128] underline underline-offset-4">
+                Read The Asian Pearl Story
+              </Link>
+            </div>
+            <div className="w-full lg:w-[45%]">
+              <div className="relative w-full aspect-[3/2] overflow-hidden">
+                <Image
+                  src={imgJciGrandSlam}
+                  alt="JCI members holding JCI Grand Slam 2026 belts at a gathering"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 45vw"
+                />
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -456,7 +500,7 @@ export default function JCIPage() {
             </h2>
             <div className="flex flex-col gap-5 text-left font-inter text-lg text-[#282828] leading-relaxed">
               <p className="text-justify">
-                Over the years, Myles has also represented the chapter through active participation in major conferences and conventions. His JCI record reflects involvement in the JCI Philippines National Convention, JCI Area Conference, ASPAC, and World Congress platforms — most recently as Project Chairman of the Grand Slam Mission for Clark 2026, a global campaign to bring JCI World Congress to the Philippines. Featured in The Asian Pearl, JCI Manila&apos;s official publication, the mission took Myles and the delegation across three continents to build relationships and rally international support for the Philippines&apos; bid. This kind of sustained engagement matters in JCI Manila, where contribution is measured not only by titles held, but by the consistency of presence, service, and chapter support over time.
+                Over the years, Myles has also represented the chapter through active participation in major conferences and conventions. His JCI record reflects involvement in the JCI Philippines National Convention, JCI Area Conference, ASPAC, and World Congress platforms — including a 2026 JCI Grand Slam and service as Project Chairman of the Grand Slam Mission for Clark 2026, a global campaign to bring JCI World Congress to the Philippines. Featured in The Asian Pearl, JCI Manila&apos;s official publication, the mission took Myles and the delegation across three continents to build relationships and rally international support for the Philippines&apos; bid. This kind of sustained engagement matters in JCI Manila, where contribution is measured not only by titles held, but by the consistency of presence, service, and chapter support over time.
               </p>
               <p className="text-justify">
                 Today, the achievements of Myles Yeo Tan in JCI Manila form an important part of

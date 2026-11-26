@@ -9,7 +9,7 @@ const breadcrumbStructuredData = breadcrumbSchema([
 export const metadata: Metadata = {
   title: 'Myles Tan — Full Biography & Profile | Myles Yeo Tan',
   description:
-    'Myles Yeo Tan (Myles Tan) is a Singapore-based cryptocurrency trader, Registered Financial Planner (RFP), Certified Technical Analyst (CTA), Lean Six Sigma Certified operator, Rotary Club of Manila member (STAR Rotarian of the Quarter, October 2026), Filipino World Travelers Member (100th member) and 2026 FWT Travel Photo Contest Top 12 Winner (7 continents, 69+ countries), Christian entrepreneur, and public speaker. Chief Operating Officer of Ilyon Industrial Corporation and former Chief Operating Officer of ZFT Trading Republic.',
+    'Myles Yeo Tan (Myles Tan) is a Singapore-based cryptocurrency trader, Registered Financial Planner (RFP), Certified Technical Analyst (CTA), Lean Six Sigma Certified operator, Rotary Club of Manila member (STAR Rotarian of the Quarter, October 2026), 2026 JCI Grand Slammer, Filipino World Travelers Member (100th member) and 2026 FWT Travel Photo Contest Top 12 Winner (7 continents, 69+ countries), Christian entrepreneur, and public speaker. Chief Operating Officer of Ilyon Industrial Corporation and former Chief Operating Officer of ZFT Trading Republic.',
   alternates: { canonical: 'https://mylesyeotan.com/bio' },
   openGraph: {
     title: 'Myles Tan — Full Biography',
@@ -59,7 +59,11 @@ export default function BioPage() {
           Myles is a sought-after speaker on cryptocurrency trading, financial stewardship, Christian
           entrepreneurship, and purpose-driven leadership. He is an active member of JCI (Junior
           Chamber International) Manila since 2012, where he has held leadership roles and won
-          national speaking competitions.
+          national speaking competitions. In 2026 he won the JCI Grand Slam Award for attending all
+          four JCI Area Conferences, in Spain, Antigua, C&ocirc;te d&rsquo;Ivoire, and Japan &mdash; one
+          of four JCI Manila Grand Slammers. This is separate from his role as Project Chairman of
+          the Grand Slam Mission for Clark 2026. In November 2026 he was also featured in Balita,
+          the official news organ of the Rotary Club of Manila.
         </p>
       </section>
 
@@ -76,9 +80,11 @@ export default function BioPage() {
           <li>RCManila Foundation, Inc. (RCMFI) — Lifetime Member (September 2026)</li>
           <li>Filipino World Travelers (FWT) — 100th Member (October 2026); Member (September 2026); Affiliate (April 2026); Top 12 Winner, 2026 FWT Travel Photo Contest (August 2026); explored all 7 continents and more than 69 countries</li>
           <li>JCI Manila Member since 2012; Commissioner for Training; AVANTE Training Chair; Project Chairman, Grand Slam Mission for Clark 2026</li>
+          <li>JCI Grand Slam Award — 2026 JCI Grand Slammer (attended all four JCI Area Conferences)</li>
           <li>1st Place — JCIP Area Conference Public Speaking (2019)</li>
           <li>1st Runner-Up — JCIP National Convention Public Speaking (2019)</li>
           <li>STAR Rotarian of the Quarter — Rotary Club of Manila (October 2026)</li>
+          <li>Featured in Balita Issue No. 4114 — Rotary Club of Manila (November 2026)</li>
           <li>CSB Bible School — Systematic Theology &amp; Practical Theology (2021)</li>
           <li>The Preachers&rsquo; Academy — Hermeneutics, Exegesis, Homiletics (2021)</li>
           <li>RZIM Academy — Apologetics Core Module (2020)</li>

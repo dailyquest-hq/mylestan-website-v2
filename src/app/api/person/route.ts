@@ -44,6 +44,8 @@ const person = {
     'Featured in The Asian Pearl (JCI Manila official publication) as Project Chairman, Grand Slam Mission for Clark 2026',
     'Top 12 Winner — 2026 Filipino World Travelers (FWT) Travel Photo Contest',
     'STAR Rotarian of the Quarter — Rotary Club of Manila (Q1 Rotary Year 2026–2027)',
+    'JCI Grand Slam Award (2026) — JCI Grand Slammer for attending all four JCI Area Conferences; separate from the Grand Slam Mission for Clark 2026 project chairmanship',
+    'Featured in Balita Issue No. 4114 (Rotary Club of Manila official news organ) as STAR Rotarian Myles Yeo Tan (November 2026)',
   ],
   services: [
     'Crypto, Stocks & Commodities Trading Analysis',

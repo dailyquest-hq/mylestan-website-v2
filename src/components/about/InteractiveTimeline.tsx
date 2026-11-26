@@ -26,6 +26,8 @@ import imgCcfDavaoAngpao from "@/assets/media-speaking/ccf-davao-more-than-an-an
 import imgFwtPhotoContestCert from "@/assets/about/fwt-photo-contest-certificate-august-2026.jpg";
 import imgFwtMembershipCert from "@/assets/about/fwt-membership-certificate-september-2026.jpg";
 import imgStarRotarianCert from "@/assets/about/star-rotarian-of-the-quarter-certificate-october-2026.jpg";
+import imgJciGrandSlam from "@/assets/media-speaking/jci-grand-slam-november-2026.jpg";
+import imgBalita from "@/assets/media-speaking/balita-rotary-club-manila-issue-4114-november-2026.jpg";
 import imgYggPlaySummit from "@/assets/about/ygg-play-summit-2025.jpg";
 import imgPreachersAcademy from "@/assets/about/preachers-academy-certificate.jpg";
 import imgCsbBibleSchool from "@/assets/about/csb-bible-school-certificate.jpg";
@@ -52,6 +54,20 @@ const timelineData: YearData[] = [
   {
     year: "2026",
     events: [
+      {
+        date: "NOVEMBER",
+        title: "Won the JCI Grand Slam Award",
+        description: "Became a 2026 JCI Grand Slammer by attending all four JCI Area Conferences across every region of the world — in Spain, Antigua, Côte d'Ivoire, and Japan. The four JCI Manila Grand Slammers are Luis Angelo \"LA\" Sevilla, Atty. Jerik Jacoba, Keon Chester Chan, and Myles Yeo Tan. Grand Slammer status comes from attending all four conferences, and is separate from Myles' role as Project Chairman of the Grand Slam Mission for Clark 2026.",
+        url: "https://theasianpearl.com/%f0%9f%8c%8d%f0%9f%8f%86-from-manila-to-the-world-against-all-odds/",
+        image: imgJciGrandSlam.src
+      },
+      {
+        date: "NOVEMBER 12",
+        title: "Myles Tan Featured in Balita Issue No. 4114",
+        description: "Profiled as \"STAR Rotarian Myles Yeo Tan\" in Balita Issue No. 4114, the official news organ of the Rotary Club of Manila. In the In Focus Q&A, Myles talks about his faith, his interest in pickleball, and his favorite part of Rotary: the fellowship that leads to meaningful service.",
+        url: "https://rcmanila.org/balita/4114/star-rotarian-myles-yeo-tan",
+        image: imgBalita.src
+      },
       {
         date: "OCTOBER",
         title: "Became the 100th Member of Filipino World Travelers",

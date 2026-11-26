@@ -51,6 +51,28 @@ Conventions that matter:
 - A **role/title or affiliation change** is a wider batch than a speaking gig — see the
   identity-surface checklist below. A one-off talk does NOT need those files.
 
+## Awards & media features — the full surface list
+
+An award or a press feature is a **wider** batch than a speaking gig (see `fe64b83`,
+`24a9fd0` + `fbcf767`):
+
+- `src/app/media-speaking/page.tsx` — `AWARD` / `MEDIA FEATURE` card (newest first),
+  `EventRow`, and a refreshed "Latest Recognition" hero (its two stats and footer line too)
+- `src/components/about/InteractiveTimeline.tsx` — timeline entry
+- `src/app/page.tsx` — Past Achievements milestone
+- `src/app/bio/page.tsx` — meta description, intro paragraph, Credentials & Roles list
+- `src/lib/schemas.ts` Person `award`, and `src/app/api/person/route.ts` `awards`
+- `src/app/faqs/page.tsx` — trustworthiness answer, **twice** (accordion + FAQPage schema)
+- `public/llms.txt` (trustworthiness + awards answers) and `public/ai.txt` (`Awards:`)
+- `src/app/jci-manila/page.tsx` when it is a JCI item
+
+No `eventSchema` entry: awards and features are not Events (`6b840fc`). A blog post only when
+Myles asks or sends full article copy.
+
+**Grand Slam wording:** "2026 JCI Grand Slammer" (attended all four JCI Area Conferences) and
+"Project Chairman, Grand Slam Mission for Clark 2026" (a campaign role) are different things.
+Never merge them; Myles checks that search and AI answers keep them apart.
+
 ## Identity & credential changes — the full surface list
 
 Job title, employer, certification, membership: these appear on **seven** surfaces, four of
