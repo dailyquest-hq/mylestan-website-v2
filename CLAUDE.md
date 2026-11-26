@@ -20,6 +20,9 @@ git show <recent-content-commit> -- src/app/media-speaking/page.tsx
 Recent reference commits: `96aab6b` (Alpha Intel + CCF Davao), `0d69178` (JCI Foundation Pin),
 `aa01316` (JCI Foundation Pin blog post), `4f404c9` (The Asian Pearl feature).
 
+**For any update from Myles, run the `content-update` skill** (`.claude/skills/content-update/`).
+It gives the order of work; the surface lists are below.
+
 ## The content-batch pattern
 
 A speaking engagement / media feature / recognition normally touches **three files plus an asset**:
