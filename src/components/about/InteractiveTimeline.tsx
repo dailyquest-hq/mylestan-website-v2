@@ -74,7 +74,7 @@ const timelineData: YearData[] = [
       {
         date: "NOVEMBER",
         title: "Named to TradeFlock's Asia's 40 Under 40 2026",
-        description: "Honoured among TradeFlock's Asia's 40 Under 40 2026. The feature, \"The Leadership Power of Letting Go,\" follows his path from sales to Chief Operating Officer of Ilyon Industrial Corporation, and one lesson: the more responsibility he gained, the more he had to give away.",
+        description: "Honoured among TradeFlock's Asia's 40 Under 40 2026. The feature, \"The Leadership Power of Letting Go,\" follows his path from sales to Chief Operating Officer of Ilyon Industrial Corporation, and one lesson: the more responsibility he gained, the more he had to give away. It is built on sales, supply chain, Six Sigma, and the communities that taught him to serve: Toastmasters, JCI Manila and Rotary. Myles thanked TradeFlock, his team at Ilyon Industrial, his family, and every mentor who believed in him.",
         url: "https://www.tradeflockasia.com/myles-yeo-tan-asias-40-under-40-2026/",
         image: imgTradeFlock.src
       },

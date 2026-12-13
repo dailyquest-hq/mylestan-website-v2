@@ -16,6 +16,11 @@ Work directly in the main session. The surface lists live in the repo `CLAUDE.md
 | Title, employer, certification, membership | "Identity & credential changes" | `be5d5b4` + `70b2744`, `ffe40d9` |
 | Blog post (only if asked, or full article copy was sent) | Conventions bullet on blogs | `aa01316`, `a83420b` |
 
+Inventory everything Myles sent: each message, image, link and closing line. In the report, say where
+each one went, and which are unused and why. An official poster or certificate is the card image; pad
+it rather than let the card crop its text. The "Latest Recognition" banner is two stats and a footer
+line, never an image.
+
 ## 2. Read the past commits in full, before editing
 
 File lists, commit messages and memory notes are not a review. Read the patches. Raw patches are

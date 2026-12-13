@@ -21,7 +21,7 @@ import imgFwtPhotoContest from "@/assets/media-speaking/fwt-travel-photo-contest
 import imgStarRotarian from "@/assets/about/star-rotarian-of-the-quarter-certificate-october-2026.jpg";
 import imgJciGrandSlam from "@/assets/media-speaking/jci-grand-slam-november-2026.jpg";
 import imgBalita from "@/assets/media-speaking/balita-rotary-club-manila-issue-4114-november-2026.jpg";
-import imgTradeFlock from "@/assets/media-speaking/tradeflock-asia-40-under-40-november-2026.jpg";
+import imgTradeFlockPoster from "@/assets/media-speaking/tradeflock-asia-40-under-40-poster-november-2026.jpg";
 import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-november-2026.jpg";
 import imgBalita4116 from "@/assets/media-speaking/balita-rotary-club-manila-issue-4116-december-2026.jpg";
 
@@ -147,7 +147,7 @@ export default function MediaSpeakingPage() {
                   description="Recognized with the Rotary Major Donor Level 1 Award in his first year with the Rotary Club of Manila, honoring cumulative giving of US$10,000 to The Rotary Foundation."
                />
                <VideoCard
-                  image={imgTradeFlock}
+                  image={imgTradeFlockPoster}
                   title="Named to TradeFlock’s Asia’s 40 Under 40 2026"
                   type="MEDIA FEATURE"
                   duration="NOV 2026"
