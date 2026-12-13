@@ -36,6 +36,8 @@ anything that is not a real event). Also read the project memory notes for past 
 - Note the byline, the date, and which of Myles's words (award names, titles) the source does **not**
   use. Tell the user about those; do not invent official names, dates or counts.
 - Link the specific article, without `utm_` parameters.
+- Balita: read both the web article (`rcmanila.org/balita/<issue>/<slug>`) and the issue's printed PDF.
+  Print can say more: in 4116 only print mentioned the Major Donor contribution.
 - A recognition and a campaign role with similar names stay separate (see the Grand Slam wording rule).
 - A picture whose main subject is someone else: say what it is in the card description.
 - Never turn a dated historical entry into present tense.
@@ -46,6 +48,9 @@ Assets: `src/assets/media-speaking/<slug>-<month>-<year>.jpg`, mode 644. Then ed
 the list. `grep -rn "<key term>" src/ public/` finds older wording that now reads as stale or
 conflicts with the new item.
 
+A new blog post also means editing the hand-written "featured post" block in
+`src/app/blogs/page.tsx` and moving the previous featured post into the grid.
+
 ## 5. Verify
 
 ```bash
@@ -54,6 +59,8 @@ npx tsc --noEmit && npm test && npm run build
 
 - Screenshot changed pages (memory note `reference_headless_screenshot_recipe`), server started and
   stopped with `~/.claude/bin/dev-server.sh`.
+- Photos: the card (240px high, play button at its center) and the `/about` timeline (200px high)
+  crop differently. Check in both that no face is cut off or covered.
 - One fresh-context sonnet reviewer, read-only: every new claim against the sources, missed surfaces,
   ordering.
 - If Myles gave search queries, run them **before** deploy and save the results as the baseline.
