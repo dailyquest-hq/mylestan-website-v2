@@ -134,7 +134,9 @@ export default function Homepage() {
                 { year: "2026", text: "Became the 100th member of Filipino World Travelers (FWT)—recognized for 70 countries visited, all 7 continents reached, and a 2026 circumnavigation of the world on a Philippine passport." },
                 { year: "2026", text: "Featured in The Asian Pearl (JCI Manila's official publication) as Project Chairman of the Grand Slam Mission for Clark 2026—leading a global campaign across three continents to rally international support for the Philippines' JCI World Congress bid." },
                 { year: "2026", text: "Featured as STAR Rotarian in Balita Issue No. 4114, the official news organ of the Rotary Club of Manila—sharing on faith, pickleball, and the fellowship that leads to meaningful service." },
-                { year: "2026", text: "Won the JCI Grand Slam Award—a 2026 JCI Grand Slammer who attended all four JCI Area Conferences, in Spain, Antigua, Côte d'Ivoire, and Japan, as one of four JCI Manila members to complete it." }
+                { year: "2026", text: "Won the JCI Grand Slam Award—a 2026 JCI Grand Slammer who attended all four JCI Area Conferences, in Spain, Antigua, Côte d'Ivoire, and Japan, as one of four JCI Manila members to complete it." },
+                { year: "2026", text: "Named to TradeFlock's Asia's 40 Under 40 2026—featured on the leadership power of letting go." },
+                { year: "2026", text: "Recognized with the Rotary Major Donor Level 1 Award in his first year with the Rotary Club of Manila—honoring cumulative giving of US$10,000 to The Rotary Foundation, and covered in Balita Issue No. 4116." }
               ].map((item, index) => (
                 <div key={index} className="flex flex-col md:flex-row items-baseline border-t border-black/10 py-10 gap-8 md:gap-24 group hover:bg-gray-50 transition-colors px-4">
                   <span className="font-darker font-semibold text-5xl md:text-[48px] leading-[0.9] text-[#282828] w-32 shrink-0">{item.year}</span>

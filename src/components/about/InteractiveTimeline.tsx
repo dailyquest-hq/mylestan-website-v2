@@ -28,6 +28,9 @@ import imgFwtMembershipCert from "@/assets/about/fwt-membership-certificate-sept
 import imgStarRotarianCert from "@/assets/about/star-rotarian-of-the-quarter-certificate-october-2026.jpg";
 import imgJciGrandSlam from "@/assets/media-speaking/jci-grand-slam-november-2026.jpg";
 import imgBalita from "@/assets/media-speaking/balita-rotary-club-manila-issue-4114-november-2026.jpg";
+import imgTradeFlock from "@/assets/media-speaking/tradeflock-asia-40-under-40-november-2026.jpg";
+import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-november-2026.jpg";
+import imgBalita4116 from "@/assets/media-speaking/balita-rotary-club-manila-issue-4116-december-2026.jpg";
 import imgYggPlaySummit from "@/assets/about/ygg-play-summit-2025.jpg";
 import imgPreachersAcademy from "@/assets/about/preachers-academy-certificate.jpg";
 import imgCsbBibleSchool from "@/assets/about/csb-bible-school-certificate.jpg";
@@ -54,6 +57,27 @@ const timelineData: YearData[] = [
   {
     year: "2026",
     events: [
+      {
+        date: "DECEMBER 3",
+        title: "Myles Tan Featured in Balita Issue No. 4116",
+        description: "Balita Issue No. 4116, the official news organ of the Rotary Club of Manila, covers Myles attending \"Pagpugay,\" The Rotary Foundation Gala Night, with President Reggie Yu, and being fêted there for his Major Donor contribution to The Rotary Foundation.",
+        url: "https://rcmanila.org/balita/4116/pagpugay-the-rotary-foundation-gala-night",
+        image: imgBalita4116.src
+      },
+      {
+        date: "NOVEMBER 30",
+        title: "Recognized as Rotary Major Donor Level 1",
+        description: "Recognized with the Rotary Major Donor Level 1 Award, a milestone reached in his very first year with the Rotary Club of Manila. The award honors cumulative giving of US$10,000 to The Rotary Foundation, which funds projects in education, health, water, and community development around the world.",
+        url: "/blogs/rotary-major-donor-level-1-rotary-club-of-manila-2026",
+        image: imgMajorDonor.src
+      },
+      {
+        date: "NOVEMBER",
+        title: "Named to TradeFlock's Asia's 40 Under 40 2026",
+        description: "Honoured among TradeFlock's Asia's 40 Under 40 2026. The feature, \"The Leadership Power of Letting Go,\" follows his path from sales to Chief Operating Officer of Ilyon Industrial Corporation, and one lesson: the more responsibility he gained, the more he had to give away.",
+        url: "https://www.tradeflockasia.com/myles-yeo-tan-asias-40-under-40-2026/",
+        image: imgTradeFlock.src
+      },
       {
         date: "NOVEMBER",
         title: "Won the JCI Grand Slam Award",

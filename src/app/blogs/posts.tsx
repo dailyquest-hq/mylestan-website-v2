@@ -3,6 +3,7 @@ import imgCtaWebinar from "@/assets/media-speaking/cta-webinar-april-2026.jpg";
 import imgPesoDollar from "@/assets/blogs/peso-dollar-april-2026.jpg";
 import imgJciFoundationPin from "@/assets/blogs/jci-foundation-pin-june-2026.jpg";
 import imgStarRotarian from "@/assets/blogs/star-rotarian-of-the-quarter-october-2026.jpg";
+import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-november-2026.jpg";
 
 export interface Tip {
   number: number;
@@ -46,6 +47,49 @@ export interface Post {
 }
 
 export const posts: Post[] = [
+  {
+    slug: "rotary-major-donor-level-1-rotary-club-of-manila-2026",
+    title: "Rotary Major Donor Level 1: Recognized in Year One",
+    category: "EVENTS & RECAPS",
+    datePublished: "2026-11-30",
+    excerpt:
+      "Myles Tan has been recognized with the Rotary Major Donor Level 1 Award, a milestone he reached in his very first year with the Rotary Club of Manila.",
+    heroImage: imgMajorDonor,
+    heroImageAlt:
+      "Myles Tan holding two recognition trophies at The Rotary Foundation Gala Night, with his name on the screen behind him",
+    intro: [
+      "Myles Tan has been recognized with the Rotary Major Donor Level 1 Award, a milestone he reached in his very first year with the Rotary Club of Manila.",
+      "The award honors cumulative giving of US$10,000 to The Rotary Foundation, which funds projects in education, health, water, and community development around the world.",
+      "He was fêted for his Major Donor contribution at “Pagpugay,” The Rotary Foundation Gala Night, on November 30, 2026 at the Centro de Turismo Intramuros, Manila.",
+    ],
+    sections: [
+      {
+        heading: "Showing Up Early, Giving Consistently",
+        paragraphs: [
+          "For Myles, the recognition reflects a belief he lives by: that generosity, like leadership, begins with showing up early and giving consistently. As COO of Ilyon Industrial Corporation and an advocate of financial literacy and service, he sees giving as an investment in people and in the future.",
+        ],
+      },
+    ],
+    tips: [],
+    closing: [
+      "“Grateful to Rotary Club of Manila and to everyone who makes service possible. This is just the beginning.” — Myles Tan",
+    ],
+    cta: {
+      sectionLabel: "Balita · Issue No. 4116",
+      label: "“Pagpugay”: The Rotary Foundation Gala Night",
+      url: "https://rcmanila.org/balita/4116/pagpugay-the-rotary-foundation-gala-night",
+      description:
+        "Read the gala coverage in Balita, the official news organ of the Rotary Club of Manila.",
+      buttonLabel: "Read in Balita",
+    },
+    tags: [
+      "#RotaryClubOfManila",
+      "#RotaryFoundation",
+      "#MajorDonor",
+      "#ServiceAboveSelf",
+      "#CreateLastingImpact",
+    ],
+  },
   {
     slug: "star-rotarian-of-the-quarter-rotary-club-of-manila-2026",
     title: "Myles Tan Earns STAR Rotarian of the Quarter Recognition for Early Impact",

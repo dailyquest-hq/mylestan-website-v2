@@ -10,6 +10,7 @@ import { ArrowRight } from "lucide-react";
 import imgCtaWebinar from "@/assets/media-speaking/cta-webinar-april-2026.jpg";
 import imgJciFoundationPin from "@/assets/blogs/jci-foundation-pin-june-2026.jpg";
 import imgStarRotarian from "@/assets/blogs/star-rotarian-of-the-quarter-october-2026.jpg";
+import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-november-2026.jpg";
 import { breadcrumbSchema } from "@/lib/schemas";
 
 const breadcrumb = breadcrumbSchema([
@@ -70,9 +71,9 @@ export default function BlogsPage() {
          <div className="max-w-[1600px] mx-auto">
             <SectionLabel color="black" className="mb-12">featured post</SectionLabel>
 
-            <Link href="/blogs/star-rotarian-of-the-quarter-rotary-club-of-manila-2026" className="flex flex-col lg:flex-row gap-12 group cursor-pointer">
+            <Link href="/blogs/rotary-major-donor-level-1-rotary-club-of-manila-2026" className="flex flex-col lg:flex-row gap-12 group cursor-pointer">
                <div className="lg:w-2/3 h-[400px] lg:h-[600px] relative overflow-hidden rounded-sm bg-gray-100">
-                  <Image src={imgStarRotarian} alt="Rotary Club of Manila Certificate of Recognition presented to STAR Rtn. Myles Seymour Y. Tan as STAR Rotarian of the Quarter" fill sizes="(max-width: 1024px) 100vw, 66vw" className="object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <Image src={imgMajorDonor} alt="Myles Tan holding two recognition trophies at The Rotary Foundation Gala Night, with his name on the screen behind him" fill sizes="(max-width: 1024px) 100vw, 66vw" className="object-cover group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
                     <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity text-sm font-semibold bg-black/60 px-4 py-2 rounded inline-flex items-center gap-2">
                       Read the post <ArrowRight size={16} />
@@ -82,13 +83,13 @@ export default function BlogsPage() {
                <div className="lg:w-1/3 flex flex-col justify-center gap-6">
                   <div className="flex items-center gap-4">
                      <span className="bg-[#ed5128] text-white px-3 py-1 text-xs font-bold uppercase tracking-wider font-poppins">EVENTS & RECAPS</span>
-                     <span className="text-[#9f9f9f] font-inter text-sm">October 1, 2026</span>
+                     <span className="text-[#9f9f9f] font-inter text-sm">November 30, 2026</span>
                   </div>
                   <h2 className="font-darker font-semibold text-4xl md:text-5xl leading-[0.9] text-[#282828] group-hover:text-[#ed5128] transition-colors">
-                     Myles Tan Earns STAR Rotarian of the Quarter Recognition for Early Impact
+                     Rotary Major Donor Level 1: Recognized in Year One
                   </h2>
                   <p className="font-inter text-[#575756] text-lg leading-relaxed">
-                     Recognized for his generosity, youth advocacy, and commitment to financial literacy, Myles Tan is already making a meaningful contribution to the Rotary Club of Manila.
+                     Myles Tan has been recognized with the Rotary Major Donor Level 1 Award, a milestone he reached in his very first year with the Rotary Club of Manila.
                   </p>
                   <div className="flex items-center gap-2 text-[#282828] font-bold font-poppins text-xs tracking-wide uppercase mt-2 group-hover:text-[#ed5128] transition-colors">
                      READ THE POST <ArrowRight size={16} />
@@ -115,6 +116,15 @@ export default function BlogsPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+               <BlogCard
+                  image={imgStarRotarian.src}
+                  category="EVENTS & RECAPS"
+                  date="October 1, 2026"
+                  title="Myles Tan Earns STAR Rotarian of the Quarter Recognition for Early Impact"
+                  excerpt="Recognized for his generosity, youth advocacy, and commitment to financial literacy, Myles Tan is already making a meaningful contribution to the Rotary Club of Manila."
+                  href="/blogs/star-rotarian-of-the-quarter-rotary-club-of-manila-2026"
+                  onImageClick={setPreviewImage}
+               />
                <BlogCard
                   image={imgJciFoundationPin.src}
                   category="EVENTS & RECAPS"

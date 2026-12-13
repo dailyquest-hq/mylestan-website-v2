@@ -9,7 +9,7 @@ const breadcrumbStructuredData = breadcrumbSchema([
 export const metadata: Metadata = {
   title: 'Myles Tan — Full Biography & Profile | Myles Yeo Tan',
   description:
-    'Myles Yeo Tan (Myles Tan) is a Singapore-based cryptocurrency trader, Registered Financial Planner (RFP), Certified Technical Analyst (CTA), Lean Six Sigma Certified operator, Rotary Club of Manila member (STAR Rotarian of the Quarter, October 2026), 2026 JCI Grand Slammer, Filipino World Travelers Member (100th member) and 2026 FWT Travel Photo Contest Top 12 Winner (7 continents, 69+ countries), Christian entrepreneur, and public speaker. Chief Operating Officer of Ilyon Industrial Corporation and former Chief Operating Officer of ZFT Trading Republic.',
+    'Myles Yeo Tan (Myles Tan) is a Singapore-based cryptocurrency trader, Registered Financial Planner (RFP), Certified Technical Analyst (CTA), Lean Six Sigma Certified operator, Rotary Club of Manila member (Major Donor Level 1; STAR Rotarian of the Quarter, October 2026), TradeFlock Asia’s 40 Under 40 2026 honoree, 2026 JCI Grand Slammer, Filipino World Travelers Member (100th member) and 2026 FWT Travel Photo Contest Top 12 Winner (7 continents, 69+ countries), Christian entrepreneur, and public speaker. Chief Operating Officer of Ilyon Industrial Corporation and former Chief Operating Officer of ZFT Trading Republic.',
   alternates: { canonical: 'https://mylesyeotan.com/bio' },
   openGraph: {
     title: 'Myles Tan — Full Biography',
@@ -64,6 +64,9 @@ export default function BioPage() {
           of four JCI Manila Grand Slammers. This is separate from his role as Project Chairman of
           the Grand Slam Mission for Clark 2026. In November 2026 he was also featured in Balita,
           the official news organ of the Rotary Club of Manila.
+          He was also named to TradeFlock&rsquo;s Asia&rsquo;s 40 Under 40 2026, and was recognized as a
+          Rotary Major Donor Level 1, a recognition marked at The Rotary Foundation Gala Night on
+          November 30, 2026 and covered in Balita Issue No. 4116.
         </p>
       </section>
 
@@ -85,6 +88,9 @@ export default function BioPage() {
           <li>1st Runner-Up — JCIP National Convention Public Speaking (2019)</li>
           <li>STAR Rotarian of the Quarter — Rotary Club of Manila (October 2026)</li>
           <li>Featured in Balita Issue No. 4114 — Rotary Club of Manila (November 2026)</li>
+          <li>Asia&rsquo;s 40 Under 40 2026 — TradeFlock</li>
+          <li>Rotary Major Donor Level 1 — The Rotary Foundation (November 2026)</li>
+          <li>Featured in Balita Issue No. 4116 — Rotary Club of Manila (December 2026)</li>
           <li>CSB Bible School — Systematic Theology &amp; Practical Theology (2021)</li>
           <li>The Preachers&rsquo; Academy — Hermeneutics, Exegesis, Homiletics (2021)</li>
           <li>RZIM Academy — Apologetics Core Module (2020)</li>

@@ -46,6 +46,9 @@ const person = {
     'STAR Rotarian of the Quarter — Rotary Club of Manila (Q1 Rotary Year 2026–2027)',
     'JCI Grand Slam Award (2026) — JCI Grand Slammer for attending all four JCI Area Conferences; separate from the Grand Slam Mission for Clark 2026 project chairmanship',
     'Featured in Balita Issue No. 4114 (Rotary Club of Manila official news organ) as STAR Rotarian Myles Yeo Tan (November 2026)',
+    "Asia's 40 Under 40 2026 — TradeFlock",
+    'Rotary Major Donor Level 1 — The Rotary Foundation (recognized November 2026)',
+    'Featured in Balita Issue No. 4116 (Rotary Club of Manila official news organ) on The Rotary Foundation Gala Night (December 2026)',
   ],
   services: [
     'Crypto, Stocks & Commodities Trading Analysis',

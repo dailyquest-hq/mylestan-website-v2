@@ -21,6 +21,9 @@ import imgFwtPhotoContest from "@/assets/media-speaking/fwt-travel-photo-contest
 import imgStarRotarian from "@/assets/about/star-rotarian-of-the-quarter-certificate-october-2026.jpg";
 import imgJciGrandSlam from "@/assets/media-speaking/jci-grand-slam-november-2026.jpg";
 import imgBalita from "@/assets/media-speaking/balita-rotary-club-manila-issue-4114-november-2026.jpg";
+import imgTradeFlock from "@/assets/media-speaking/tradeflock-asia-40-under-40-november-2026.jpg";
+import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-november-2026.jpg";
+import imgBalita4116 from "@/assets/media-speaking/balita-rotary-club-manila-issue-4116-december-2026.jpg";
 
 export default function MediaSpeakingPage() {
   return (
@@ -64,38 +67,38 @@ export default function MediaSpeakingPage() {
             <div className="w-full lg:w-1/2 bg-[#0f100a] text-white p-10 md:p-14 flex flex-col justify-center gap-8 rounded-sm">
                <div className="grid grid-cols-2 gap-6">
                   <div className="flex flex-col gap-1">
-                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">4</span>
-                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">JCI Area Conferences</span>
+                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">40</span>
+                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">Asia’s 40 Under 40</span>
                   </div>
                   <div className="flex flex-col gap-1">
-                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">4</span>
-                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">JCI Manila Grand Slammers</span>
+                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">13</span>
+                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">Years in Leadership</span>
                   </div>
                </div>
                <div className="flex items-center gap-3 pt-6 border-t border-white/10">
                   <Globe size={20} className="text-[#ed5128]" />
-                  <span className="font-poppins text-sm uppercase tracking-wider text-white/80">JCI Grand Slam · 2026</span>
+                  <span className="font-poppins text-sm uppercase tracking-wider text-white/80">TradeFlock Asia · 2026</span>
                </div>
             </div>
             <div className="w-full lg:w-1/2 flex flex-col gap-6 justify-center">
                <SectionLabel color="black">latest recognition</SectionLabel>
                <h2 className="font-darker font-semibold text-4xl md:text-[48px] leading-[0.95] text-black">
-                  Myles Tan Wins the JCI Grand Slam Award
+                  Named to Asia&rsquo;s 40 Under 40 2026
                </h2>
                <p className="font-poppins text-[#575756] text-base md:text-lg leading-relaxed">
-                  Myles Tan is a 2026 JCI Grand Slammer. He attended all four JCI Area Conferences across every region of the world — in Spain, Antigua, Côte d&apos;Ivoire, and Japan — something The Asian Pearl reports very few JCI members anywhere have done.
+                  TradeFlock, a business magazine, has named Myles Tan among Asia&rsquo;s 40 Under 40 2026, its spotlight on emerging entrepreneurs, executives, and leaders across Asia.
                </p>
                <p className="font-poppins text-[#575756] text-base md:text-lg leading-relaxed">
-                  He is one of four JCI Manila members to complete it, with Luis Angelo &ldquo;LA&rdquo; Sevilla, Atty. Jerik Jacoba, and Keon Chester Chan. Grand Slammer status comes from attending all four conferences. It is separate from his role as Project Chairman of the Grand Slam Mission for Clark 2026.
+                  His feature, &ldquo;The Leadership Power of Letting Go,&rdquo; follows his path from sales to Chief Operating Officer of Ilyon Industrial Corporation, and one lesson: the more responsibility he gained, the more he had to give away.
                </p>
                <Link
-                  href="https://theasianpearl.com/%f0%9f%8c%8d%f0%9f%8f%86-from-manila-to-the-world-against-all-odds/"
+                  href="https://www.tradeflockasia.com/myles-yeo-tan-asias-40-under-40-2026/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-2 self-start"
                >
                   <Button className="bg-[#ed5128] hover:bg-[#d9401b] text-white rounded-none uppercase h-12 px-8 inline-flex items-center gap-2">
-                     Read The Asian Pearl Story <ArrowUpRight size={16} />
+                     Read the TradeFlock Feature <ArrowUpRight size={16} />
                   </Button>
                </Link>
             </div>
@@ -127,6 +130,30 @@ export default function MediaSpeakingPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+               <VideoCard
+                  image={imgBalita4116}
+                  title="Myles Tan Featured in Balita Issue No. 4116"
+                  type="MEDIA FEATURE"
+                  duration="DEC 2026"
+                  url="https://rcmanila.org/balita/4116/pagpugay-the-rotary-foundation-gala-night"
+                  description="Featured in Balita Issue No. 4116 (December 3, 2026), the official news organ of the Rotary Club of Manila, attending “Pagpugay,” The Rotary Foundation Gala Night, with President Reggie Yu, where he was fêted for his Major Donor contribution."
+               />
+               <VideoCard
+                  image={imgMajorDonor}
+                  title="Recognized as Rotary Major Donor Level 1"
+                  type="AWARD"
+                  duration="NOV 2026"
+                  url="/blogs/rotary-major-donor-level-1-rotary-club-of-manila-2026"
+                  description="Recognized with the Rotary Major Donor Level 1 Award in his first year with the Rotary Club of Manila, honoring cumulative giving of US$10,000 to The Rotary Foundation."
+               />
+               <VideoCard
+                  image={imgTradeFlock}
+                  title="Named to TradeFlock’s Asia’s 40 Under 40 2026"
+                  type="MEDIA FEATURE"
+                  duration="NOV 2026"
+                  url="https://www.tradeflockasia.com/myles-yeo-tan-asias-40-under-40-2026/"
+                  description="Honoured among Asia’s 40 Under 40 2026. His feature, “The Leadership Power of Letting Go,” is about one lesson: the more responsibility he gained, the more he had to give away."
+               />
                <VideoCard
                   image={imgJciGrandSlam}
                   title="Myles Tan Wins the JCI Grand Slam Award"
@@ -453,6 +480,27 @@ export default function MediaSpeakingPage() {
                   location="Spain · Antigua · Côte d’Ivoire · Japan"
                   role="2026 JCI Grand Slammer"
                   url="https://theasianpearl.com/%f0%9f%8c%8d%f0%9f%8f%86-from-manila-to-the-world-against-all-odds/"
+               />
+               <EventRow
+                  date="NOV 2026"
+                  title="Named to TradeFlock’s Asia’s 40 Under 40 2026"
+                  location="TradeFlock · Asia"
+                  role="Honoree"
+                  url="https://www.tradeflockasia.com/myles-yeo-tan-asias-40-under-40-2026/"
+               />
+               <EventRow
+                  date="NOV 2026"
+                  title="Recognized as Rotary Major Donor Level 1"
+                  location="Intramuros · Manila, Philippines"
+                  role="Major Donor"
+                  url="/blogs/rotary-major-donor-level-1-rotary-club-of-manila-2026"
+               />
+               <EventRow
+                  date="DEC 2026"
+                  title="Featured in Balita Issue No. 4116"
+                  location="Rotary Club of Manila · Manila, Philippines"
+                  role="Featured Rotarian"
+                  url="https://rcmanila.org/balita/4116/pagpugay-the-rotary-foundation-gala-night"
                />
             </div>
          </div>
