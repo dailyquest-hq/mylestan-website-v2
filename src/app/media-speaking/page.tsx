@@ -24,6 +24,7 @@ import imgBalita from "@/assets/media-speaking/balita-rotary-club-manila-issue-4
 import imgTradeFlockPoster from "@/assets/media-speaking/tradeflock-asia-40-under-40-poster-november-2026.jpg";
 import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-november-2026.jpg";
 import imgBalita4116 from "@/assets/media-speaking/balita-rotary-club-manila-issue-4116-december-2026.jpg";
+import imgBitPinas from "@/assets/media-speaking/bitpinas-year-in-review-card-december-2026.jpg";
 
 export default function MediaSpeakingPage() {
   return (
@@ -67,38 +68,38 @@ export default function MediaSpeakingPage() {
             <div className="w-full lg:w-1/2 bg-[#0f100a] text-white p-10 md:p-14 flex flex-col justify-center gap-8 rounded-sm">
                <div className="grid grid-cols-2 gap-6">
                   <div className="flex flex-col gap-1">
-                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">40</span>
-                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">Asia’s 40 Under 40</span>
+                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">2026</span>
+                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">Year in Review</span>
                   </div>
                   <div className="flex flex-col gap-1">
-                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">13</span>
-                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">Years in Leadership</span>
+                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">2027</span>
+                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">Outlook</span>
                   </div>
                </div>
                <div className="flex items-center gap-3 pt-6 border-t border-white/10">
                   <Globe size={20} className="text-[#ed5128]" />
-                  <span className="font-poppins text-sm uppercase tracking-wider text-white/80">TradeFlock Asia · 2026</span>
+                  <span className="font-poppins text-sm uppercase tracking-wider text-white/80">BitPinas · December 2026</span>
                </div>
             </div>
             <div className="w-full lg:w-1/2 flex flex-col gap-6 justify-center">
                <SectionLabel color="black">latest recognition</SectionLabel>
                <h2 className="font-darker font-semibold text-4xl md:text-[48px] leading-[0.95] text-black">
-                  Named to Asia&rsquo;s 40 Under 40 2026
+                  Featured in BitPinas&rsquo; 2026 Year in Review
                </h2>
                <p className="font-poppins text-[#575756] text-base md:text-lg leading-relaxed">
-                  TradeFlock, a business magazine, has named Myles Tan among Asia&rsquo;s 40 Under 40 2026, its spotlight on emerging entrepreneurs, executives, and leaders across Asia.
+                  BitPinas, a Philippine crypto and blockchain news site, interviewed Myles Tan for its 2026 Year in Review on trading in dollars while measuring goals in pesos, with inflation high and the peso under pressure.
                </p>
                <p className="font-poppins text-[#575756] text-base md:text-lg leading-relaxed">
-                  His feature, &ldquo;The Leadership Power of Letting Go,&rdquo; follows his path from sales to Chief Operating Officer of Ilyon Industrial Corporation, and one lesson: the more responsibility he gained, the more he had to give away.
+                  Looking to 2027, he plans to expand a practical crypto edition of his financial literacy program, focused on how investors prepare for 30% price swings in either direction, and to use AI to stress-test his own trade theses.
                </p>
                <Link
-                  href="https://www.tradeflockasia.com/myles-yeo-tan-asias-40-under-40-2026/"
+                  href="https://bitpinas.com/feature/2026-year-in-review-myles-tan/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-2 self-start"
                >
                   <Button className="bg-[#ed5128] hover:bg-[#d9401b] text-white rounded-none uppercase h-12 px-8 inline-flex items-center gap-2">
-                     Read the TradeFlock Feature <ArrowUpRight size={16} />
+                     Read the BitPinas Feature <ArrowUpRight size={16} />
                   </Button>
                </Link>
             </div>
@@ -130,6 +131,14 @@ export default function MediaSpeakingPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+               <VideoCard
+                  image={imgBitPinas}
+                  title="Myles Tan Featured in BitPinas’ 2026 Year in Review"
+                  type="MEDIA FEATURE"
+                  duration="DEC 2026"
+                  url="https://bitpinas.com/feature/2026-year-in-review-myles-tan/"
+                  description="“Trading in Dollars, Living in Pesos” (December 11, 2026): Myles on tracking returns in two currencies, preparing Filipinos for 30% crypto price swings, and using AI to stress-test his trades."
+               />
                <VideoCard
                   image={imgBalita4116}
                   title="Myles Tan Featured in Balita Issue No. 4116"
@@ -501,6 +510,13 @@ export default function MediaSpeakingPage() {
                   location="Rotary Club of Manila · Manila, Philippines"
                   role="Featured Rotarian"
                   url="https://rcmanila.org/balita/4116/pagpugay-the-rotary-foundation-gala-night"
+               />
+               <EventRow
+                  date="DEC 2026"
+                  title="Featured in BitPinas’ 2026 Year in Review"
+                  location="BitPinas · Philippines"
+                  role="Interviewee"
+                  url="https://bitpinas.com/feature/2026-year-in-review-myles-tan/"
                />
             </div>
          </div>

@@ -11,7 +11,7 @@ import imgNatconStage from "@/assets/jci/natcon-2019-stage.jpg";
 import imgJciGrandSlam from "@/assets/media-speaking/jci-grand-slam-november-2026.jpg";
 
 export const metadata: Metadata = {
-  title: "Myles Yeo Tan | JCI Manila Achievements, Leadership, and Public Speaking Champion Philippines",
+  title: "Myles Yeo Tan | 2026 JCI Grand Slammer, JCI Manila Leader & Speaking Champion",
   description:
     "Discover the JCI Manila achievements of Myles Yeo Tan — 2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, 2026 JCI Grand Slammer, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-long record of leadership, training, ONTO projects, Sea of Life, and community-building within JCI Philippines.",
   keywords: [
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     canonical: "/jci-manila",
   },
   openGraph: {
-    title: "Myles Yeo Tan | JCI Manila Achievements, Leadership, and Public Speaking Champion Philippines",
+    title: "Myles Yeo Tan | 2026 JCI Grand Slammer, JCI Manila Leader & Speaking Champion",
     description:
       "2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, 2026 JCI Grand Slammer, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-plus record of leadership, service, and community impact within JCI Manila and JCI Philippines.",
     url: "https://mylesyeotan.com/jci-manila",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Myles Yeo Tan | JCI Manila Achievements, Leadership, and Public Speaking Champion Philippines",
+    title: "Myles Yeo Tan | 2026 JCI Grand Slammer, JCI Manila Leader & Speaking Champion",
     description:
       "2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, 2026 JCI Grand Slammer, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-plus record of leadership, service, and community impact within JCI Manila and JCI Philippines.",
     images: ["/og-image.jpg"],

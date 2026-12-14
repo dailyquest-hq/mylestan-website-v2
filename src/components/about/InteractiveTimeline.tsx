@@ -31,6 +31,7 @@ import imgBalita from "@/assets/media-speaking/balita-rotary-club-manila-issue-4
 import imgTradeFlock from "@/assets/media-speaking/tradeflock-asia-40-under-40-november-2026.jpg";
 import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-november-2026.jpg";
 import imgBalita4116 from "@/assets/media-speaking/balita-rotary-club-manila-issue-4116-december-2026.jpg";
+import imgBitPinas from "@/assets/media-speaking/bitpinas-year-in-review-december-2026.jpg";
 import imgYggPlaySummit from "@/assets/about/ygg-play-summit-2025.jpg";
 import imgPreachersAcademy from "@/assets/about/preachers-academy-certificate.jpg";
 import imgCsbBibleSchool from "@/assets/about/csb-bible-school-certificate.jpg";
@@ -57,6 +58,13 @@ const timelineData: YearData[] = [
   {
     year: "2026",
     events: [
+      {
+        date: "DECEMBER 11",
+        title: "Myles Tan Featured in BitPinas' 2026 Year in Review",
+        description: "In \"Trading in Dollars, Living in Pesos,\" BitPinas' year-end interview, Myles talks about tracking returns in two currencies and sizing trades to fit his life. He cited bringing cryptocurrency discussions into his \"Know Yourself, Know Your Money\" talks through the Rotary Club of Manila as his primary 2026 milestone. For 2027, he plans to expand a practical crypto edition of the financial literacy program, focused on preparing for 30% price swings in either direction, and to use AI to stress-test his trade theses.",
+        url: "https://bitpinas.com/feature/2026-year-in-review-myles-tan/",
+        image: imgBitPinas.src
+      },
       {
         date: "DECEMBER 3",
         title: "Myles Tan Featured in Balita Issue No. 4116",

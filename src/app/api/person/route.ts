@@ -24,6 +24,7 @@ const person = {
     'Certified Technical Analyst (CTA)',
     'Lean Six Sigma Yellow Belt (2026)',
     'Lean Six Sigma White Belt (2026)',
+    'Executive Diploma in Supply Chain',
     'Systematic Theology & Practical Theology — CSB Bible School (2021)',
     'Hermeneutics, Exegesis, Homiletics — The Preachers\' Academy (2021)',
     'Apologetics Core Module — RZIM Academy (2020)',
@@ -49,6 +50,7 @@ const person = {
     "Asia's 40 Under 40 2026 — TradeFlock",
     'Rotary Major Donor Level 1 — The Rotary Foundation (recognized November 2026)',
     'Featured in Balita Issue No. 4116 (Rotary Club of Manila official news organ) on The Rotary Foundation Gala Night (December 2026)',
+    "Featured in BitPinas' 2026 Year in Review (December 2026)",
   ],
   services: [
     'Crypto, Stocks & Commodities Trading Analysis',

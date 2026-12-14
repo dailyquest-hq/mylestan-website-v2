@@ -79,6 +79,11 @@ export const personSchema = {
     },
     {
       "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Diploma",
+      "name": "Executive Diploma in Supply Chain"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
       "credentialCategory": "Certificate",
       "name": "CSB Bible School — Systematic Theology & Practical Theology (2021)",
       "validFrom": "2021-12-01"
@@ -159,7 +164,8 @@ export const personSchema = {
     "Featured in Balita Issue No. 4114 (Rotary Club of Manila official news organ) as STAR Rotarian Myles Yeo Tan (November 2026)",
     "Asia's 40 Under 40 2026 — TradeFlock",
     "Rotary Major Donor Level 1 — The Rotary Foundation (recognized November 2026)",
-    "Featured in Balita Issue No. 4116 (Rotary Club of Manila official news organ) on The Rotary Foundation Gala Night (December 2026)"
+    "Featured in Balita Issue No. 4116 (Rotary Club of Manila official news organ) on The Rotary Foundation Gala Night (December 2026)",
+    "Featured in BitPinas' 2026 Year in Review (December 2026)"
   ],
   "knowsLanguage": ["English", "Filipino"],
   "alumniOf": [
