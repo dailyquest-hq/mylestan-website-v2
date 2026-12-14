@@ -7,8 +7,8 @@ interface SectionLabelProps {
 
 export function SectionLabel({ children, color = "orange", className = "" }: SectionLabelProps) {
   const colorClass = {
-    orange: "text-primary-orange",
-    black: "text-dark-text",
+    orange: "text-brand-orange",
+    black: "text-brand-charcoal",
     white: "text-white",
   }[color];
 
