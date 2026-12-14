@@ -95,7 +95,7 @@ const timelineData: YearData[] = [
       {
         date: "OCTOBER",
         title: "Became the 100th Member of Filipino World Travelers",
-        description: "Named the 100th member of Filipino World Travelers (FWT). Based in Manila and travelling solely on a Philippine passport, Myles has visited 70 countries, reached all seven continents in 2017 and circumnavigated the world in 2026. Although he joined as an Affiliate just days after the FWT 3rd Year Anniversary, he has been active throughout: attending the FWT Manila meet-up in May and the virtual meet-up in August, placing among the 12 winners of the 2026 FWT Travel Photo Contest, and preparing to join the FWT delegation at the JCI World Congress in Clark this November. An investor in Lakbay Museum, he has also voiced strong support for the upcoming launch of the FWT Museum.",
+        description: "Named the 100th member of Filipino World Travelers (FWT). Based in Manila and travelling solely on a Philippine passport, Myles has visited 70 countries, reached all seven continents in 2017 and circumnavigated the world in 2026. Although he joined as an Affiliate just days after the FWT 3rd Year Anniversary, he has been active throughout: attending the FWT Manila meet-up in May and the virtual meet-up in August, placing among the 12 winners of the 2026 FWT Travel Photo Contest, and, at the time, preparing to join the FWT delegation at the JCI World Congress in Clark in November 2026. An investor in Lakbay Museum, he has also voiced strong support for the upcoming launch of the FWT Museum.",
         url: "https://www.facebook.com/share/p/1GvZia72hb/"
       },
       {
