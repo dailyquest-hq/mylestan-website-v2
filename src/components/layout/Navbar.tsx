@@ -37,8 +37,8 @@ export function Navbar() {
               href={link.href}
               style={{ cursor: 'pointer' }}
               className={cn(
-                "hover:text-primary-orange transition-colors duration-200 capitalize",
-                pathname === link.href && "text-primary-orange"
+                "hover:text-brand-orange transition-colors duration-200 capitalize",
+                pathname === link.href && "text-brand-orange"
               )}
             >
               {link.name}
@@ -71,8 +71,8 @@ export function Navbar() {
               onClick={() => setMobileMenuOpen(false)}
               style={{ cursor: 'pointer' }}
               className={cn(
-                "font-darker font-semibold text-3xl md:text-4xl hover:text-primary-orange transition-colors capitalize",
-                pathname === link.href && "text-primary-orange"
+                "font-darker font-semibold text-3xl md:text-4xl hover:text-brand-orange transition-colors capitalize",
+                pathname === link.href && "text-brand-orange"
               )}
             >
               {link.name}

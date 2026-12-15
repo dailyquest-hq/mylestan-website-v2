@@ -15,9 +15,9 @@ export function buttonVariants({ variant = "primary", size = "default" }: { vari
   };
 
   const variants = {
-    primary: "bg-primary-orange text-white hover:bg-[#d6411b]",
-    outline: "border border-primary-orange text-primary-orange hover:bg-primary-orange hover:text-white",
-    white: "bg-white text-primary-orange hover:bg-gray-100",
+    primary: "bg-brand-orange text-white hover:bg-[#d6411b]",
+    outline: "border border-brand-orange text-brand-orange hover:bg-brand-orange hover:text-white",
+    white: "bg-white text-brand-orange hover:bg-gray-100",
     ghost: "bg-transparent hover:bg-gray-100",
   };
 

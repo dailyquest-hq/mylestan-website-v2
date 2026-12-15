@@ -95,7 +95,7 @@ export default function ContactPage() {
                  type="text"
                  placeholder="Name"
                  required
-                 className="w-full bg-[#f0f0f0] px-4 sm:px-6 py-3 sm:py-4 placeholder-[#282828] text-[#282828] font-inter text-base focus:outline-none focus:ring-1 focus:ring-primary-orange"
+                 className="w-full bg-[#f0f0f0] px-4 sm:px-6 py-3 sm:py-4 placeholder-[#282828] text-[#282828] font-inter text-base focus:outline-none focus:ring-1 focus:ring-brand-orange"
                />
                <label htmlFor="contact-email" className="sr-only">Email</label>
                <input
@@ -103,7 +103,7 @@ export default function ContactPage() {
                  type="email"
                  placeholder="Email"
                  required
-                 className="w-full bg-[#f0f0f0] px-4 sm:px-6 py-3 sm:py-4 placeholder-[#282828] text-[#282828] font-inter text-base focus:outline-none focus:ring-1 focus:ring-primary-orange"
+                 className="w-full bg-[#f0f0f0] px-4 sm:px-6 py-3 sm:py-4 placeholder-[#282828] text-[#282828] font-inter text-base focus:outline-none focus:ring-1 focus:ring-brand-orange"
                />
                <label htmlFor="contact-message" className="sr-only">Message</label>
                <textarea
@@ -111,7 +111,7 @@ export default function ContactPage() {
                  placeholder="Message"
                  rows={5}
                  required
-                 className="w-full bg-[#f0f0f0] px-4 sm:px-6 py-3 sm:py-4 placeholder-[#282828] text-[#282828] font-inter text-base focus:outline-none focus:ring-1 focus:ring-primary-orange resize-none"
+                 className="w-full bg-[#f0f0f0] px-4 sm:px-6 py-3 sm:py-4 placeholder-[#282828] text-[#282828] font-inter text-base focus:outline-none focus:ring-1 focus:ring-brand-orange resize-none"
                />
                <div className="flex justify-center mt-6">
                  <Button type="submit" disabled={loading} className="bg-[#ed5128] hover:bg-[#d9401b] text-white h-12 px-12 text-base font-bold rounded-none uppercase">

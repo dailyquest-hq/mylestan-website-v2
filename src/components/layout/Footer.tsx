@@ -64,7 +64,7 @@ export function Footer() {
                   id="footer-email"
                   type="email"
                   placeholder="Enter your email"
-                  className="flex-1 bg-white/10 border border-white/20 px-4 py-3 text-white placeholder:text-[#bbc6c6] focus:outline-none focus:border-primary-orange transition-colors"
+                  className="flex-1 bg-white/10 border border-white/20 px-4 py-3 text-white placeholder:text-[#bbc6c6] focus:outline-none focus:border-brand-orange transition-colors"
                 />
                 <Button onClick={handleSubscribe} disabled={subscribing} className="h-auto">{subscribing ? 'SUBSCRIBING...' : 'SUBSCRIBE'}</Button>
               </div>
@@ -78,7 +78,7 @@ export function Footer() {
               <h4 className="font-darker font-bold text-xl">Quick Links</h4>
               <div className="flex flex-col gap-2 font-inter text-[#9f9f9f]">
                 {quickLinks.map(link => (
-                  <Link key={link.name} href={link.href} className="hover:text-primary-orange transition-colors cursor-pointer">
+                  <Link key={link.name} href={link.href} className="hover:text-brand-orange transition-colors cursor-pointer">
                     {link.name}
                   </Link>
                 ))}
@@ -90,7 +90,7 @@ export function Footer() {
               <h4 className="font-darker font-bold text-xl">Need Help?</h4>
               <div className="flex flex-col gap-2 font-inter text-[#9f9f9f]">
                 {helpLinks.map(link => (
-                  <Link key={link.name} href={link.href} className="hover:text-primary-orange transition-colors cursor-pointer">
+                  <Link key={link.name} href={link.href} className="hover:text-brand-orange transition-colors cursor-pointer">
                     {link.name}
                   </Link>
                 ))}
@@ -101,16 +101,16 @@ export function Footer() {
             <div className="flex flex-col gap-4">
               <h4 className="font-darker font-bold text-xl">Follow Us</h4>
               <div className="flex gap-3">
-                <Link href="https://www.facebook.com/mylestanministries" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-11 h-11 rounded-full border border-white flex items-center justify-center hover:bg-primary-orange hover:border-primary-orange transition-colors focus:outline-none focus:ring-2 focus:ring-[#ed5128] focus:ring-offset-2 focus:ring-offset-black">
+                <Link href="https://www.facebook.com/mylestanministries" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-11 h-11 rounded-full border border-white flex items-center justify-center hover:bg-brand-orange hover:border-brand-orange transition-colors focus:outline-none focus:ring-2 focus:ring-[#ed5128] focus:ring-offset-2 focus:ring-offset-black">
                   <Facebook size={18} />
                 </Link>
-                <Link href="https://www.instagram.com/mylestan" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-11 h-11 rounded-full border border-white flex items-center justify-center hover:bg-primary-orange hover:border-primary-orange transition-colors focus:outline-none focus:ring-2 focus:ring-[#ed5128] focus:ring-offset-2 focus:ring-offset-black">
+                <Link href="https://www.instagram.com/mylestan" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-11 h-11 rounded-full border border-white flex items-center justify-center hover:bg-brand-orange hover:border-brand-orange transition-colors focus:outline-none focus:ring-2 focus:ring-[#ed5128] focus:ring-offset-2 focus:ring-offset-black">
                   <Instagram size={18} />
                 </Link>
-                <Link href="https://www.youtube.com/@MylesTanMinistries" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-11 h-11 rounded-full border border-white flex items-center justify-center hover:bg-primary-orange hover:border-primary-orange transition-colors focus:outline-none focus:ring-2 focus:ring-[#ed5128] focus:ring-offset-2 focus:ring-offset-black">
+                <Link href="https://www.youtube.com/@MylesTanMinistries" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-11 h-11 rounded-full border border-white flex items-center justify-center hover:bg-brand-orange hover:border-brand-orange transition-colors focus:outline-none focus:ring-2 focus:ring-[#ed5128] focus:ring-offset-2 focus:ring-offset-black">
                   <Youtube size={18} />
                 </Link>
-                <Link href="https://www.linkedin.com/in/myles-yeo-tan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-11 h-11 rounded-full border border-white flex items-center justify-center hover:bg-primary-orange hover:border-primary-orange transition-colors focus:outline-none focus:ring-2 focus:ring-[#ed5128] focus:ring-offset-2 focus:ring-offset-black">
+                <Link href="https://www.linkedin.com/in/myles-yeo-tan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-11 h-11 rounded-full border border-white flex items-center justify-center hover:bg-brand-orange hover:border-brand-orange transition-colors focus:outline-none focus:ring-2 focus:ring-[#ed5128] focus:ring-offset-2 focus:ring-offset-black">
                   <Linkedin size={18} />
                 </Link>
               </div>
