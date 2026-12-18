@@ -39,8 +39,10 @@ const person = {
     'Alpha Intel — US Stocks Advisor (since June 2026)',
   ],
   awards: [
+    'Competent Leader (CL) — Toastmasters International (August 2017)',
     '1st Place — JCIP Area Conference Public Speaking (2019)',
     '1st Runner-Up — JCIP National Convention Public Speaking (2019)',
+    'Distinguished Toastmaster (DTM) — Toastmasters International (April 2020)',
     'Icon of Play — YGG Play Summit 2025',
     'Featured in The Asian Pearl (JCI Manila official publication) as Project Chairman, Grand Slam Mission for Clark 2026',
     'Top 12 Winner — 2026 Filipino World Travelers (FWT) Travel Photo Contest',

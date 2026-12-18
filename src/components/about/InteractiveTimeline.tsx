@@ -341,6 +341,12 @@ const timelineData: YearData[] = [
         url: "https://www.youtube.com/watch?v=74K1HXLi53I"
       },
       {
+        date: "APRIL 23",
+        title: "Earned the Distinguished Toastmaster (DTM) Award",
+        description: "Earned the Distinguished Toastmaster (DTM) award from Toastmasters International, its highest recognition for communication and leadership. He had received its Competent Leader (CL) award on August 31, 2017.",
+        url: "https://www.linkedin.com/posts/myles-yeo-tan_mylesyeotan-distinguishedtoastmaster-dtm-activity-7421041292392017920-fzKc"
+      },
+      {
         date: "JANUARY",
         title: "Completed RZIM Academy Apologetics Core Module",
         description: "Completed the comprehensive Apologetics Core Module at The RZIM Academy.",

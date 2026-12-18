@@ -116,6 +116,7 @@ export default function Homepage() {
            <div className="flex flex-col">
               {[
                 { year: "2020", text: "Founded Myles Tan Ministries, reaching 1,000 followers in first year." },
+                { year: "2020", text: "Earned the Distinguished Toastmaster (DTM) award from Toastmasters International—its highest recognition for communication and leadership, after its Competent Leader (CL) award in 2017." },
                 { year: "2021", text: "Launched the MTM YouTube channel that impacted 5,000 individuals. Invited to speak at multiple churches, where messages delivered led to numerous decisions for Christ." },
                 { year: "2021", text: "By the grace of God, converted a ₱12,000 NFT purchase into ₱6,000,000, delivering nearly 50,000% ROI through early positioning and disciplined exit strategy." },
                 { year: "2022", text: "Accumulated Bitcoin below $20,000 and exited above $100,000, delivering over 400% ROI through cycle awareness and risk-controlled execution." },

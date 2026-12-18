@@ -44,7 +44,8 @@ export default function BioPage() {
         <p className="font-inter text-[#282828] text-base leading-relaxed mb-4">
           He holds multiple professional certifications including Registered Financial Planner (RFP),
           Certified Technical Analyst (CTA), and Lean Six Sigma White Belt &amp; Yellow Belt, and holds an
-          Executive Diploma in Supply Chain. His
+          Executive Diploma in Supply Chain. He is a Distinguished Toastmaster (DTM, April 2020)
+          and Competent Leader (CL, August 2017) from Toastmasters International. His
           approach integrates rigorous financial analysis with faith-based wisdom, helping individuals
           and businesses make confident, values-aligned financial decisions. He is also a member of
           the Rotary Club of Manila—the first Rotary club in Asia—and a Member of the Filipino World
@@ -89,8 +90,10 @@ export default function BioPage() {
           <li>Filipino World Travelers (FWT) — 100th Member (October 2026); Member (September 2026); Affiliate (April 2026); Top 12 Winner, 2026 FWT Travel Photo Contest (August 2026); explored all 7 continents and more than 69 countries</li>
           <li>JCI Manila Member since 2012; Commissioner for Training; AVANTE Training Chair; Project Chairman, Grand Slam Mission for Clark 2026</li>
           <li>JCI Grand Slam Award — 2026 JCI Grand Slammer (attended all four JCI Area Conferences)</li>
+          <li>Competent Leader (CL) — Toastmasters International (August 2017)</li>
           <li>1st Place — JCIP Area Conference Public Speaking (2019)</li>
           <li>1st Runner-Up — JCIP National Convention Public Speaking (2019)</li>
+          <li>Distinguished Toastmaster (DTM) — Toastmasters International (April 2020)</li>
           <li>Featured in RFP Philippines&rsquo; Real Finance People (September 2026)</li>
           <li>STAR Rotarian of the Quarter — Rotary Club of Manila (October 2026)</li>
           <li>Featured in Balita Issue No. 4114 — Rotary Club of Manila (November 2026)</li>
