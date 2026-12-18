@@ -9,7 +9,7 @@ const breadcrumbStructuredData = breadcrumbSchema([
 export const metadata: Metadata = {
   title: 'Myles Tan — Full Biography & Profile | Myles Yeo Tan',
   description:
-    'Myles Yeo Tan (Myles Tan) is a Singapore-based cryptocurrency trader, Registered Financial Planner (RFP), Certified Technical Analyst (CTA), Lean Six Sigma Certified operator, Rotary Club of Manila member (Major Donor Level 1; STAR Rotarian of the Quarter, October 2026), TradeFlock Asia’s 40 Under 40 2026 honoree, featured in BitPinas’ 2026 Year in Review and in RFP Philippines’ Real Finance People, 2026 JCI Grand Slammer, Filipino World Travelers Member (100th member) and 2026 FWT Travel Photo Contest Top 12 Winner (7 continents, 69+ countries), Christian entrepreneur, and public speaker. Chief Operating Officer of Ilyon Industrial Corporation and former Chief Operating Officer of ZFT Trading Republic.',
+    'Myles Yeo Tan (Myles Tan): Singapore-based crypto trader and Registered Financial Planner (RFP), Christian entrepreneur, COO of Ilyon Industrial Corporation.',
   alternates: { canonical: 'https://mylesyeotan.com/bio' },
   openGraph: {
     title: 'Myles Tan — Full Biography',
