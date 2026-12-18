@@ -4,7 +4,7 @@ import imgFwtPhotoContest from "@/assets/media-speaking/fwt-travel-photo-contest
 
 export const metadata: Metadata = {
   title: "Myles Tan Media Features, Speaking Engagements & Awards",
-  description: "Press features, speaking engagements, awards, and recognitions for Myles Yeo Tan — covering faith, finance, leadership, and entrepreneurship. Featured on Bilyonaryo News, ZFT Trading Republic, YGG Play Summit, and more.",
+  description: "Press, awards and recognitions for Myles Yeo Tan: RFP Philippines Real Finance People, BitPinas, TradeFlock 40 Under 40, JCI Grand Slam Award and more.",
   alternates: {
     canonical: "/media-speaking",
   },

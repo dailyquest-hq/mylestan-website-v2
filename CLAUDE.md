@@ -78,7 +78,9 @@ sends it months later (his "December 2026" heading is the batch label). Announce
 dating is only the fallback for an undated page (TradeFlock). Card, `EventRow`, timeline and
 home go in the date's position; bio list, `award` arrays and `ai.txt` `Awards:` are
 chronological too, not append-only. If the hero then showcases an item that is not the newest
-dated one, its label is `featured recognition`, not `latest recognition`.
+dated one, its label is `featured recognition`, not `latest recognition`. By default the hero stays
+on the newest-dated item, matching the first card below it and every other surface; showcase an
+older item there only when Myles or the owner asks for it.
 
 **Grand Slam wording:** "2026 JCI Grand Slammer" (attended all four JCI Area Conferences) and
 "Project Chairman, Grand Slam Mission for Clark 2026" (a campaign role) are different things.
