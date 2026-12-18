@@ -13,7 +13,7 @@ import imgJciGrandSlam from "@/assets/media-speaking/jci-grand-slam-november-202
 export const metadata: Metadata = {
   title: "Myles Yeo Tan | 2026 JCI Grand Slammer, JCI Manila Leader & Speaking Champion",
   description:
-    "Discover the JCI Manila achievements of Myles Yeo Tan — 2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up, 2026 JCI Grand Slammer, and Project Chairman of the Grand Slam Mission for Clark 2026. A decade-long record of leadership, training, ONTO projects, Sea of Life, and community-building within JCI Philippines.",
+    "Myles Yeo Tan, JCI Manila: 2019 JCI Area 2 Public Speaking Champion, NATCON 1st Runner-Up and 2026 JCI Grand Slammer, a decade of leadership in JCI Philippines.",
   keywords: [
     "Myles Yeo Tan JCI Manila",
     "Myles Tan JCI Philippines",
