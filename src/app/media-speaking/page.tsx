@@ -25,6 +25,7 @@ import imgTradeFlockPoster from "@/assets/media-speaking/tradeflock-asia-40-unde
 import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-november-2026.jpg";
 import imgBalita4116 from "@/assets/media-speaking/balita-rotary-club-manila-issue-4116-december-2026.jpg";
 import imgBitPinas from "@/assets/media-speaking/bitpinas-year-in-review-card-december-2026.jpg";
+import imgRfpRealFinancePeople from "@/assets/media-speaking/rfp-real-finance-people-card-september-2026.jpg";
 
 export default function MediaSpeakingPage() {
   return (
@@ -62,44 +63,44 @@ export default function MediaSpeakingPage() {
          </div>
       </section>
 
-      {/* Latest Recognition */}
+      {/* Featured Recognition */}
       <section className="bg-[#f5f5f5] py-20 md:py-32 px-5">
          <div className="max-w-[1600px] mx-auto flex flex-col lg:flex-row gap-12 lg:gap-20 items-stretch">
             <div className="w-full lg:w-1/2 bg-[#0f100a] text-white p-10 md:p-14 flex flex-col justify-center gap-8 rounded-sm">
                <div className="grid grid-cols-2 gap-6">
                   <div className="flex flex-col gap-1">
-                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">2026</span>
-                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">Year in Review</span>
+                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">RFP®</span>
+                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">Real Finance People</span>
                   </div>
                   <div className="flex flex-col gap-1">
-                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">2027</span>
-                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">Outlook</span>
+                     <span className="font-darker font-semibold text-[64px] md:text-[88px] leading-none text-[#ed5128]">2026</span>
+                     <span className="font-poppins text-sm uppercase tracking-wider text-white/70">RFP Philippines Feature</span>
                   </div>
                </div>
                <div className="flex items-center gap-3 pt-6 border-t border-white/10">
                   <Globe size={20} className="text-[#ed5128]" />
-                  <span className="font-poppins text-sm uppercase tracking-wider text-white/80">BitPinas · December 2026</span>
+                  <span className="font-poppins text-sm uppercase tracking-wider text-white/80">RFP Philippines · September 24, 2026</span>
                </div>
             </div>
             <div className="w-full lg:w-1/2 flex flex-col gap-6 justify-center">
-               <SectionLabel color="black">latest recognition</SectionLabel>
+               <SectionLabel color="black">featured recognition</SectionLabel>
                <h2 className="font-darker font-semibold text-4xl md:text-[48px] leading-[0.95] text-black">
-                  Featured in BitPinas&rsquo; 2026 Year in Review
+                  Featured in RFP Philippines&rsquo; Real Finance People
                </h2>
                <p className="font-poppins text-[#575756] text-base md:text-lg leading-relaxed">
-                  BitPinas, a Philippine crypto and blockchain news site, interviewed Myles Tan for its 2026 Year in Review on trading in dollars while measuring goals in pesos, with inflation high and the peso under pressure.
+                  RFP Philippines featured Myles Y. Tan, RFP&reg;, in its Real Finance People series, following his journey in financial planning, investing, and wealth stewardship, his professional achievements, and his commitment to integrating Christian principles with financial discipline.
                </p>
                <p className="font-poppins text-[#575756] text-base md:text-lg leading-relaxed">
-                  Looking to 2027, he plans to expand a practical crypto edition of his financial literacy program, focused on how investors prepare for 30% price swings in either direction, and to use AI to stress-test his own trade theses.
+                  In the interview he shares the lessons behind his money mindset: &ldquo;You must control your money. Don&rsquo;t let money control you,&rdquo; his 50/15/25/10 budget, and, as a Christian, treating every saving, spending, and investing decision as a spiritual decision.
                </p>
                <Link
-                  href="https://bitpinas.com/feature/2026-year-in-review-myles-tan/"
+                  href="https://rfp.ph/real-finance-people-myles-y-tan-rfp/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-2 self-start"
                >
                   <Button className="bg-[#ed5128] hover:bg-[#d9401b] text-white rounded-none uppercase h-12 px-8 inline-flex items-center gap-2">
-                     Read the BitPinas Feature <ArrowUpRight size={16} />
+                     Read the RFP Feature <ArrowUpRight size={16} />
                   </Button>
                </Link>
             </div>
@@ -186,6 +187,14 @@ export default function MediaSpeakingPage() {
                   duration="OCT 2026"
                   url="/blogs/star-rotarian-of-the-quarter-rotary-club-of-manila-2026"
                   description="Received the STAR Rotarian of the Quarter award for the first quarter of Rotary Year 2026–2027 — recognizing his contributions to The Rotary Foundation as a Major Donor and his work inspiring the club's Rotaract clubs on youth development and financial literacy."
+               />
+               <VideoCard
+                  image={imgRfpRealFinancePeople}
+                  title="Myles Tan Featured in RFP Philippines’ Real Finance People"
+                  type="MEDIA FEATURE"
+                  duration="SEP 2026"
+                  url="https://rfp.ph/real-finance-people-myles-y-tan-rfp/"
+                  description="Profiled by RFP Philippines in its Real Finance People series (September 24, 2026): Myles Y. Tan, RFP®, on controlling money instead of letting it control you, his 50/15/25/10 budget, and stewarding wealth as a spiritual decision. Image: the official RFP poster."
                />
                <VideoCard
                   image={imgFwtPhotoContest}
@@ -461,6 +470,13 @@ export default function MediaSpeakingPage() {
                   location="Global · Filipino World Travelers"
                   role="Member"
                   url="https://www.facebook.com/share/p/1JGrEQWTCw/"
+               />
+               <EventRow
+                  date="SEP 2026"
+                  title="Featured in RFP Philippines’ Real Finance People"
+                  location="RFP Philippines · Philippines"
+                  role="Featured RFP®"
+                  url="https://rfp.ph/real-finance-people-myles-y-tan-rfp/"
                />
                <EventRow
                   date="OCT 2026"

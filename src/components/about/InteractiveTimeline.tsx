@@ -32,6 +32,7 @@ import imgTradeFlock from "@/assets/media-speaking/tradeflock-asia-40-under-40-n
 import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-november-2026.jpg";
 import imgBalita4116 from "@/assets/media-speaking/balita-rotary-club-manila-issue-4116-december-2026.jpg";
 import imgBitPinas from "@/assets/media-speaking/bitpinas-year-in-review-december-2026.jpg";
+import imgRfpRealFinancePeople from "@/assets/media-speaking/rfp-real-finance-people-september-2026.jpg";
 import imgYggPlaySummit from "@/assets/about/ygg-play-summit-2025.jpg";
 import imgPreachersAcademy from "@/assets/about/preachers-academy-certificate.jpg";
 import imgCsbBibleSchool from "@/assets/about/csb-bible-school-certificate.jpg";
@@ -112,6 +113,13 @@ const timelineData: YearData[] = [
         description: "Received the STAR Rotarian of the Quarter award for the first quarter of Rotary Year 2026–2027 at the club's 13th Weekly Membership Meeting at Fairmont Hotel Makati, recognizing his contributions to The Rotary Foundation, Youth Service and the Area of Focus on Community Economic Development. The citation honors his support of The Rotary Foundation as a Major Donor, which helped lift the club's standing in the Foundation and the district, and his work inspiring the club's chartered Rotaract clubs on youth development and financial literacy. He was also named among the Major Donors acknowledged at the October District Monthly Meeting.",
         url: "https://www.rotarymanila.org/",
         image: imgStarRotarianCert.src
+      },
+      {
+        date: "SEPTEMBER 24",
+        title: "Myles Tan Featured in RFP Philippines' Real Finance People",
+        description: "RFP Philippines profiled Myles Y. Tan, RFP®, in its Real Finance People series. He traces his money mindset to a coin bank that taught him to save and spend wisely, shares a 50/15/25/10 budget for necessities, tithe, investment and play, and puts stewardship at the center: \"As a Christian, every saving, spending, and investing decision is a spiritual decision.\" Of the RFP program, his takeaway is \"If you fail to plan, you plan to fail.\"",
+        url: "https://rfp.ph/real-finance-people-myles-y-tan-rfp/",
+        image: imgRfpRealFinancePeople.src
       },
       {
         date: "SEPTEMBER",

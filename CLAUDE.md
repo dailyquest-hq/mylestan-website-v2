@@ -72,6 +72,14 @@ An award or a press feature is a **wider** batch than a speaking gig (see `fe64b
 No `eventSchema` entry: awards and features are not Events (`6b840fc`). A blog post only when
 Myles asks or sends full article copy.
 
+**Date by the source, place by the date** (RFP, `feat: add the RFP Philippines Real Finance People`):
+when the source page shows a date, that is the item's date on every surface, even when Myles
+sends it months later (his "December 2026" heading is the batch label). Announcement-month
+dating is only the fallback for an undated page (TradeFlock). Card, `EventRow`, timeline and
+home go in the date's position; bio list, `award` arrays and `ai.txt` `Awards:` are
+chronological too, not append-only. If the hero then showcases an item that is not the newest
+dated one, its label is `featured recognition`, not `latest recognition`.
+
 **Grand Slam wording:** "2026 JCI Grand Slammer" (attended all four JCI Area Conferences) and
 "Project Chairman, Grand Slam Mission for Clark 2026" (a campaign role) are different things.
 Never merge them; Myles checks that search and AI answers keep them apart.

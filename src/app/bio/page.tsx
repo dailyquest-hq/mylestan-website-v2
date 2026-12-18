@@ -9,7 +9,7 @@ const breadcrumbStructuredData = breadcrumbSchema([
 export const metadata: Metadata = {
   title: 'Myles Tan — Full Biography & Profile | Myles Yeo Tan',
   description:
-    'Myles Yeo Tan (Myles Tan) is a Singapore-based cryptocurrency trader, Registered Financial Planner (RFP), Certified Technical Analyst (CTA), Lean Six Sigma Certified operator, Rotary Club of Manila member (Major Donor Level 1; STAR Rotarian of the Quarter, October 2026), TradeFlock Asia’s 40 Under 40 2026 honoree, featured in BitPinas’ 2026 Year in Review, 2026 JCI Grand Slammer, Filipino World Travelers Member (100th member) and 2026 FWT Travel Photo Contest Top 12 Winner (7 continents, 69+ countries), Christian entrepreneur, and public speaker. Chief Operating Officer of Ilyon Industrial Corporation and former Chief Operating Officer of ZFT Trading Republic.',
+    'Myles Yeo Tan (Myles Tan) is a Singapore-based cryptocurrency trader, Registered Financial Planner (RFP), Certified Technical Analyst (CTA), Lean Six Sigma Certified operator, Rotary Club of Manila member (Major Donor Level 1; STAR Rotarian of the Quarter, October 2026), TradeFlock Asia’s 40 Under 40 2026 honoree, featured in BitPinas’ 2026 Year in Review and in RFP Philippines’ Real Finance People, 2026 JCI Grand Slammer, Filipino World Travelers Member (100th member) and 2026 FWT Travel Photo Contest Top 12 Winner (7 continents, 69+ countries), Christian entrepreneur, and public speaker. Chief Operating Officer of Ilyon Industrial Corporation and former Chief Operating Officer of ZFT Trading Republic.',
   alternates: { canonical: 'https://mylesyeotan.com/bio' },
   openGraph: {
     title: 'Myles Tan — Full Biography',
@@ -67,8 +67,10 @@ export default function BioPage() {
           the official news organ of the Rotary Club of Manila.
           He was also named to TradeFlock&rsquo;s Asia&rsquo;s 40 Under 40 2026, and was recognized as a
           Rotary Major Donor Level 1, a recognition marked at The Rotary Foundation Gala Night on
-          November 30, 2026 and covered in Balita Issue No. 4116. In December 2026 he was featured in
-          BitPinas&rsquo; 2026 Year in Review.
+          November 30, 2026 and covered in Balita Issue No. 4116. In September 2026 he was featured
+          in RFP Philippines&rsquo; Real Finance People, on integrating Christian principles with
+          disciplined financial stewardship, and in December 2026 in BitPinas&rsquo; 2026 Year in
+          Review.
         </p>
       </section>
 
@@ -89,6 +91,7 @@ export default function BioPage() {
           <li>JCI Grand Slam Award — 2026 JCI Grand Slammer (attended all four JCI Area Conferences)</li>
           <li>1st Place — JCIP Area Conference Public Speaking (2019)</li>
           <li>1st Runner-Up — JCIP National Convention Public Speaking (2019)</li>
+          <li>Featured in RFP Philippines&rsquo; Real Finance People (September 2026)</li>
           <li>STAR Rotarian of the Quarter — Rotary Club of Manila (October 2026)</li>
           <li>Featured in Balita Issue No. 4114 — Rotary Club of Manila (November 2026)</li>
           <li>Asia&rsquo;s 40 Under 40 2026 — TradeFlock</li>
