@@ -70,7 +70,7 @@ A new blog post also means editing the hand-written "featured post" block in
 `src/app/blogs/page.tsx` and moving the previous featured post into the grid.
 
 Lists are chronological, not append-only: the bio list, the `award` arrays, `ai.txt` `Awards:` and
-the home milestones take an item at its date's position. The card grid, timeline and Press & Awards
+The home milestones, card grid, timeline and Press & Awards
 banner are newest first; `EventRow`s are oldest first.
 
 **Meta descriptions stay under about 160 characters.** Read them with the Read tool (an inline

@@ -11,6 +11,16 @@ export default {
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
       },
+      keyframes: {
+        rise: { from: { opacity: '0', transform: 'translateY(40px)' }, to: { opacity: '1', transform: 'translateY(0)' } },
+        settle: { from: { transform: 'scale(1.15)' }, to: { transform: 'scale(1)' } },
+        ticker: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },
+      },
+      animation: {
+        rise: 'rise 0.8s ease-out both',
+        settle: 'settle 2s ease-out both',
+        ticker: 'ticker 35s linear infinite',
+      },
       colors: {
         'brand-orange': '#ed5128',
         'brand-orange-hover': '#d9401b',

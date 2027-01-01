@@ -62,7 +62,7 @@ An award or a press feature is a **wider** batch than a speaking gig (see `fe64b
 - `src/app/media-speaking/page.tsx` — `AWARD` / `MEDIA FEATURE` card (newest first),
   `EventRow`, and a refreshed "Latest Recognition" hero (its two stats and footer line too)
 - `src/components/about/InteractiveTimeline.tsx` — timeline entry
-- `src/app/page.tsx` — Past Achievements milestone
+- `src/app/page.tsx` — Past Achievements milestone (`milestones` array, newest first; the first 6 show before "See more")
 - `src/app/bio/page.tsx` — meta description, intro paragraph, Credentials & Roles list
 - `src/lib/schemas.ts` Person `award`, and `src/app/api/person/route.ts` `awards`
 - `src/app/faqs/page.tsx` — trustworthiness answer, **twice** (accordion + FAQPage schema)
@@ -76,7 +76,7 @@ Myles asks or sends full article copy.
 when the source page shows a date, that is the item's date on every surface, even when Myles
 sends it months later (his "December 2026" heading is the batch label). Announcement-month
 dating is only the fallback for an undated page (TradeFlock). Card, `EventRow`, timeline and
-home go in the date's position; bio list, `award` arrays and `ai.txt` `Awards:` are
+home (newest first) go in the date's position; bio list, `award` arrays and `ai.txt` `Awards:` are
 chronological too, not append-only. If the hero then showcases an item that is not the newest
 dated one, its label is `featured recognition`, not `latest recognition`. By default the hero stays
 on the newest-dated item, matching the first card below it and every other surface; showcase an
