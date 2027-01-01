@@ -172,6 +172,15 @@ const events = [
     url: "https://www.rivervalleyirregulars.com",
     description: "'Your Voice Matters' — a Rotary Youth & Vocational Service initiative by River Valley Irregulars, the Rotary Club of Manila, Myles Tan Ministries, and the Rotaract Club of Manila — a two-part workshop on understanding your personality, money habits, and financial future. Part 1 covers DISC personality, leadership, communication, self-awareness, and S.M.A.R.T. goal-setting; Part 2 covers money personality, budgeting, emergency funds, cash flow, generational wealth, responsible investing, market basics, and an introduction to cryptocurrency.",
   }),
+  eventSchema({
+    name: "Beyond Limits: the 5th Annual Art Exhibit of the Angels of Rendu",
+    startDate: "2026-10-01T16:00:00+08:00",
+    endDate: "2026-10-25",
+    location: "LRI Design Plaza, Makati City, Philippines",
+    isOnline: false,
+    url: "https://rcmanila.org/events/beyond-limits-art-exhibit-2026",
+    description: "A fundraising art exhibit of the Rotary Club of Manila and Hospicio de San Jose, chaired by Myles Yeo Tan, for the children's physical therapy and rehabilitation facility.",
+  }),
 ];
 
 // The 2026 FWT Travel Photo Contest win is an award, not an event — modelling it as an

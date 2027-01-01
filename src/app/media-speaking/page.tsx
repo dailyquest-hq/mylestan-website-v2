@@ -26,6 +26,9 @@ import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-no
 import imgBalita4116 from "@/assets/media-speaking/balita-rotary-club-manila-issue-4116-december-2026.jpg";
 import imgBitPinas from "@/assets/media-speaking/bitpinas-year-in-review-card-december-2026.jpg";
 import imgRfpRealFinancePeople from "@/assets/media-speaking/rfp-real-finance-people-card-september-2026.jpg";
+import imgFinancialAdviser from "@/assets/media-speaking/financial-adviser-cta-january-2026.jpg";
+import imgBeyondLimits from "@/assets/media-speaking/beyond-limits-art-exhibit-october-2026.jpg";
+import imgPaloKontraPolio from "@/assets/media-speaking/palo-kontra-polio-october-2026.jpg";
 
 export default function MediaSpeakingPage() {
   return (
@@ -181,12 +184,28 @@ export default function MediaSpeakingPage() {
                   description="Profiled as “STAR Rotarian Myles Yeo Tan” in Balita Issue No. 4114 (November 12, 2026), the official news organ of the Rotary Club of Manila — an In Focus Q&A on faith, pickleball, and the fellowship that leads to meaningful service. Image: the issue cover."
                />
                <VideoCard
+                  image={imgPaloKontraPolio}
+                  title="Representing Rotary Club of Manila at Palo Kontra Polio"
+                  type="COMMUNITY EVENT"
+                  duration="OCT 2026"
+                  url="https://rcmanila.org/balita/4112/rotary-club-of-manila-joins-palo-kontra-polio-of-rotary-district-3800"
+                  description="Joined Palo Kontra Polio of Rotary District 3800, hosted by the Rotary Club of Marikina East at The Dink Loft, Marikina City, on October 24, 2026 — as covered in Balita Issue No. 4112."
+               />
+               <VideoCard
                   image={imgStarRotarian}
                   title="Named STAR Rotarian of the Quarter — Rotary Club of Manila"
                   type="AWARD"
                   duration="OCT 2026"
                   url="/blogs/star-rotarian-of-the-quarter-rotary-club-of-manila-2026"
                   description="Received the STAR Rotarian of the Quarter award for the first quarter of Rotary Year 2026–2027 — recognizing his contributions to The Rotary Foundation as a Major Donor and his work inspiring the club's Rotaract clubs on youth development and financial literacy."
+               />
+               <VideoCard
+                  image={imgBeyondLimits}
+                  title="Chairman of Beyond Limits, a Rotary Club of Manila Art Exhibit"
+                  type="FUNDRAISER"
+                  duration="OCT 2026"
+                  url="https://rcmanila.org/events/beyond-limits-art-exhibit-2026"
+                  description="Chaired the 5th Annual Art Exhibit of the Angels of Rendu (opening night October 1, 2026), a fundraiser of the Rotary Club of Manila and Hospicio de San Jose for the children’s physical therapy and rehabilitation facility."
                />
                <VideoCard
                   image={imgRfpRealFinancePeople}
@@ -235,6 +254,14 @@ export default function MediaSpeakingPage() {
                   duration="1 hr"
                   url="https://www.facebook.com/share/p/1VRYJS5f4Z/"
                   description="Recap of the April 30, 2026 CTA webinar on where Filipino traders should position in a peso vs. dollar world — covering peso/dollar trends, crypto, stocks, gold, and global positioning."
+               />
+               <VideoCard
+                  image={imgFinancialAdviser}
+                  title="Myles Tan Featured in FinancialAdviser.ph"
+                  type="MEDIA FEATURE"
+                  duration="JAN 2026"
+                  url="https://financialadviser.ph/how-early-trading-wins-a-crypto-breakthrough-and-cta-certification-helped-him-turn-technical-analysis-into-a-career-and-a-credible-voice-in-the-market/"
+                  description="“From Trading Wins to CTA Certification” (January 5, 2026): how early stock trading, a crypto breakthrough and the Certified Technical Analyst certification built his career in technical analysis."
                />
                <VideoCard
                   image={imgBNC}
@@ -391,6 +418,13 @@ export default function MediaSpeakingPage() {
                   role="Featured Speaker / KOL"
                />
                <EventRow
+                  date="JAN 2026"
+                  title="Featured in FinancialAdviser.ph"
+                  location="FinancialAdviser.ph · Philippines"
+                  role="Interviewee"
+                  url="https://financialadviser.ph/how-early-trading-wins-a-crypto-breakthrough-and-cta-certification-helped-him-turn-technical-analysis-into-a-career-and-a-credible-voice-in-the-market/"
+               />
+               <EventRow
                   date="MAR 2026"
                   title="Lean Six Sigma White Belt Certified"
                   location="Virtual Program"
@@ -487,10 +521,24 @@ export default function MediaSpeakingPage() {
                />
                <EventRow
                   date="OCT 2026"
+                  title="Chairman of “Beyond Limits” Art Exhibit"
+                  location="LRI Design Plaza, Makati City"
+                  role="Project Chairman"
+                  url="https://rcmanila.org/events/beyond-limits-art-exhibit-2026"
+               />
+               <EventRow
+                  date="OCT 2026"
                   title="Became the 100th Member of Filipino World Travelers"
                   location="Global · Filipino World Travelers"
                   role="100th Member"
                   url="https://www.facebook.com/share/p/1GvZia72hb/"
+               />
+               <EventRow
+                  date="OCT 2026"
+                  title="Represented Rotary Club of Manila at Palo Kontra Polio"
+                  location="The Dink Loft, Marikina City"
+                  role="Participant"
+                  url="https://rcmanila.org/balita/4112/rotary-club-of-manila-joins-palo-kontra-polio-of-rotary-district-3800"
                />
                <EventRow
                   date="NOV 2026"

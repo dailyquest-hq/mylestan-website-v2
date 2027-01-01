@@ -33,6 +33,9 @@ import imgMajorDonor from "@/assets/media-speaking/rotary-major-donor-level-1-no
 import imgBalita4116 from "@/assets/media-speaking/balita-rotary-club-manila-issue-4116-december-2026.jpg";
 import imgBitPinas from "@/assets/media-speaking/bitpinas-year-in-review-december-2026.jpg";
 import imgRfpRealFinancePeople from "@/assets/media-speaking/rfp-real-finance-people-september-2026.jpg";
+import imgFinancialAdviser from "@/assets/media-speaking/financial-adviser-cta-january-2026.jpg";
+import imgBeyondLimits from "@/assets/media-speaking/beyond-limits-art-exhibit-october-2026.jpg";
+import imgPaloKontraPolio from "@/assets/media-speaking/palo-kontra-polio-october-2026.jpg";
 import imgYggPlaySummit from "@/assets/about/ygg-play-summit-2025.jpg";
 import imgPreachersAcademy from "@/assets/about/preachers-academy-certificate.jpg";
 import imgCsbBibleSchool from "@/assets/about/csb-bible-school-certificate.jpg";
@@ -102,6 +105,13 @@ const timelineData: YearData[] = [
         image: imgBalita.src
       },
       {
+        date: "OCTOBER 24",
+        title: "Represented Rotary Club of Manila at Palo Kontra Polio",
+        description: "Participated in and represented the Rotary Club of Manila at Palo Kontra Polio of Rotary District 3800, hosted by the Rotary Club of Marikina East at The Dink Loft, Marikina City. Covered in Balita Issue No. 4112.",
+        url: "https://rcmanila.org/balita/4112/rotary-club-of-manila-joins-palo-kontra-polio-of-rotary-district-3800",
+        image: imgPaloKontraPolio.src
+      },
+      {
         date: "OCTOBER",
         title: "Became the 100th Member of Filipino World Travelers",
         description: "Named the 100th member of Filipino World Travelers (FWT). Based in Manila and travelling solely on a Philippine passport, Myles has visited 70 countries, reached all seven continents in 2017 and circumnavigated the world in 2026. Although he joined as an Affiliate just days after the FWT 3rd Year Anniversary, he has been active throughout: attending the FWT Manila meet-up in May and the virtual meet-up in August, placing among the 12 winners of the 2026 FWT Travel Photo Contest, and, at the time, preparing to join the FWT delegation at the JCI World Congress in Clark in November 2026. An investor in Lakbay Museum, he has also voiced strong support for the upcoming launch of the FWT Museum.",
@@ -113,6 +123,13 @@ const timelineData: YearData[] = [
         description: "Received the STAR Rotarian of the Quarter award for the first quarter of Rotary Year 2026–2027 at the club's 13th Weekly Membership Meeting at Fairmont Hotel Makati, recognizing his contributions to The Rotary Foundation, Youth Service and the Area of Focus on Community Economic Development. The citation honors his support of The Rotary Foundation as a Major Donor, which helped lift the club's standing in the Foundation and the district, and his work inspiring the club's chartered Rotaract clubs on youth development and financial literacy. He was also named among the Major Donors acknowledged at the October District Monthly Meeting.",
         url: "https://www.rotarymanila.org/",
         image: imgStarRotarianCert.src
+      },
+      {
+        date: "OCTOBER 1",
+        title: "Chairman of Beyond Limits, an Art Exhibit for Hospicio de San Jose",
+        description: "Chaired Beyond Limits, the 5th Annual Art Exhibit of the Angels of Rendu, at LRI Design Plaza, Makati City. The joint fundraiser of the Rotary Club of Manila and Hospicio de San Jose helps fund the children's physical therapy and rehabilitation facility. Concept and curation by Celestino Palma III; public viewing ran to October 25, 2026.",
+        url: "https://rcmanila.org/events/beyond-limits-art-exhibit-2026",
+        image: imgBeyondLimits.src
       },
       {
         date: "SEPTEMBER 24",
@@ -204,6 +221,13 @@ const timelineData: YearData[] = [
         title: "Lean Six Sigma White Belt Certified",
         description: "Completed foundational Lean Six Sigma White Belt training under Prof. Dr. Marcelo Machado Fernandes, covering the core principles of process improvement, waste reduction, and operational excellence.",
         image: imgLeanSixSigmaWhite.src
+      },
+      {
+        date: "JANUARY 5",
+        title: "Myles Tan Featured in FinancialAdviser.ph",
+        description: "In \"From Trading Wins to CTA Certification: Building a Career in Technical Analysis,\" Myles traces his start as a college student trading the Philippine stock market in 2012, his breakthrough in crypto, and how the Certified Technical Analyst certification built his credibility as a market educator.",
+        url: "https://financialadviser.ph/how-early-trading-wins-a-crypto-breakthrough-and-cta-certification-helped-him-turn-technical-analysis-into-a-career-and-a-credible-voice-in-the-market/",
+        image: imgFinancialAdviser.src
       }
     ]
   },

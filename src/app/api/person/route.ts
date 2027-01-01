@@ -44,6 +44,7 @@ const person = {
     '1st Runner-Up — JCIP National Convention Public Speaking (2019)',
     'Distinguished Toastmaster (DTM) — Toastmasters International (April 2020)',
     'Icon of Play — YGG Play Summit 2025',
+    'Featured in FinancialAdviser.ph (January 2026)',
     'Featured in The Asian Pearl (JCI Manila official publication) as Project Chairman, Grand Slam Mission for Clark 2026',
     'Top 12 Winner — 2026 Filipino World Travelers (FWT) Travel Photo Contest',
     "Featured in RFP Philippines' Real Finance People (September 2026)",

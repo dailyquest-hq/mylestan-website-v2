@@ -71,7 +71,9 @@ export default function BioPage() {
           November 30, 2026 and covered in Balita Issue No. 4116. In September 2026 he was featured
           in RFP Philippines&rsquo; Real Finance People, on integrating Christian principles with
           disciplined financial stewardship, and in December 2026 in BitPinas&rsquo; 2026 Year in
-          Review.
+          Review. FinancialAdviser.ph featured him in January 2026 on building a career in
+          technical analysis, and in October 2026 he chaired Beyond Limits, a Rotary Club of Manila
+          art exhibit for Hospicio de San Jose.
         </p>
       </section>
 
@@ -85,7 +87,7 @@ export default function BioPage() {
           <li>Chief Operating Officer — Ilyon Industrial Corporation (present)</li>
           <li>Former Chief Operating Officer — ZFT Trading Republic</li>
           <li>Founder — Myles Tan Ministries</li>
-          <li>Rotary Club of Manila — Member (inducted April 2026); STAR Rotarian of the Quarter, Q1 Rotary Year 2026–2027 (October 2026)</li>
+          <li>Rotary Club of Manila — Member (inducted April 2026); STAR Rotarian of the Quarter, Q1 Rotary Year 2026–2027 (October 2026); Chairman, Beyond Limits art exhibit (October 2026)</li>
           <li>RCManila Foundation, Inc. (RCMFI) — Lifetime Member (September 2026)</li>
           <li>Filipino World Travelers (FWT) — 100th Member (October 2026); Member (September 2026); Affiliate (April 2026); Top 12 Winner, 2026 FWT Travel Photo Contest (August 2026); explored all 7 continents and more than 69 countries</li>
           <li>JCI Manila Member since 2012; Commissioner for Training; AVANTE Training Chair; Project Chairman, Grand Slam Mission for Clark 2026</li>
@@ -94,6 +96,7 @@ export default function BioPage() {
           <li>1st Place — JCIP Area Conference Public Speaking (2019)</li>
           <li>1st Runner-Up — JCIP National Convention Public Speaking (2019)</li>
           <li>Distinguished Toastmaster (DTM) — Toastmasters International (April 2020)</li>
+          <li>Featured in FinancialAdviser.ph (January 2026)</li>
           <li>Featured in RFP Philippines&rsquo; Real Finance People (September 2026)</li>
           <li>STAR Rotarian of the Quarter — Rotary Club of Manila (October 2026)</li>
           <li>Featured in Balita Issue No. 4114 — Rotary Club of Manila (November 2026)</li>
